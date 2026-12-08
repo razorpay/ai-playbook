@@ -176,7 +176,8 @@ When changing the substrate (`manifest.yml`, `slugs.yml`, the hub generator, the
 
 ### Content rules
 
-- **No personal names.** People change roles; roles persist. Use role-language throughout. The exception: the front-matter `author` field on case studies (where the author is the artefact's owner of record).
+- **No personal names.** People change roles; roles persist. Use role-language throughout, and keep current role-holders in the program tracker. The exception: the front-matter `author` field on case studies (where the author is the artefact's owner of record).
+- **No Slack channel IDs or internal document links.** The repo and hub are public. Write a channel as its handle (`#ai-help`), never as a `slack.com/archives/…` link, and name an internal Google Doc instead of linking it (say where to ask for it). `hub/scripts/check-public-content.mjs` enforces this on every hub build.
 - **No historical phasing shorthand.** The early-version programme-phase labels were maintainer-only and never reached the reader. Use the curriculum's own framing.
 - **Tier Razorpay-specific terms.** Named directly where the chapter is literally describing Razorpay's setup (Compass plugin, Blade, Slash, Vertex, LiteLLM, POD). Generalised where the chapter is conceptual (the design system, the AI builder community, your team).
 - **No regulator-protected data anywhere.** Real PII, real PAN, real secrets, real customer identifiers. Use fixtures or redact aggressively.
@@ -185,7 +186,7 @@ When changing the substrate (`manifest.yml`, `slugs.yml`, the hub generator, the
 
 - **Em-dashes sparingly.** One per paragraph is the upper bound; two stacked in a sentence is the wrong shape.
 - **Full prose.** Avoid the `"the trap:"` / `"the discipline:"` / `"fix:"` shorthand pattern.
-- **Public-readable.** A reader outside the program should be able to follow the chapter without confusion. Internal placeholders like "the program's primary X" are acceptable when the X is genuinely role-specific; specific channel handles and people names are not.
+- **Public-readable.** A reader outside the program should be able to follow the chapter without confusion. Internal placeholders like "the program's primary X" are acceptable when the X is genuinely role-specific. Channel handles are fine; people names, Slack channel IDs, and internal document links are not.
 
 ### Review process
 

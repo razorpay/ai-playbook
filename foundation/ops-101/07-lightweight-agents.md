@@ -398,18 +398,18 @@ Three suggestions before committing one as your boss fight:
 **Previous:** [← 0B.6 Document workflows](06-document-workflows.md) · **Next:** [→ 0B.8 Building your own minimum viable wiki](08-minimum-viable-wiki.md)
 
 **Further reading**
-- [Product Agent Marketplace — a healthy cart-agent cron produced no runs for active merchants](https://razorpay.slack.com/archives/C0A94EJ38NP/p1788168466388379) — the internal incident behind the outcome-coverage funnel and explicit no-output reasons
-- [Product Agent Marketplace — a stale watermark replayed the wrong customer cohort](https://razorpay.slack.com/archives/C0A94EJ38NP/p1787553481977089?thread_ts=1787552517.288369&cid=C0A94EJ38NP) — the internal incident behind the maximum catch-up age and source-level window guard
+- Product Agent Marketplace — a healthy cart-agent cron produced no runs for active merchants — the internal incident behind the outcome-coverage funnel and explicit no-output reasons
+- Product Agent Marketplace — a stale watermark replayed the wrong customer cohort — the internal incident behind the maximum catch-up age and source-level window guard
 - [`agent-marketplace-service` #352 — clamp stale last-execution watermarks](https://github.com/razorpay/agent-marketplace-service/pull/352) — the shared resume-path guard, alert, and current/recent/missing/stale cursor tests
 - [`agent-marketplace-service` #353 — cap the feedback order-window width](https://github.com/razorpay/agent-marketplace-service/pull/353) — the independent skill-level bound that refuses an oversized historical range
-- [Product Agent Marketplace — accepted cart-recovery work ran unbounded for 29 minutes](https://razorpay.slack.com/archives/C0A94EJ38NP/p1786538573099029?thread_ts=1786538384.838939) — an internal case where a prompt HTTP response hid ongoing sequential work and a per-item dependency timeout
+- Product Agent Marketplace — accepted cart-recovery work ran unbounded for 29 minutes — an internal case where a prompt HTTP response hid ongoing sequential work and a per-item dependency timeout
 - [RFC 9110 §15.3.3 — 202 Accepted](https://datatracker.ietf.org/doc/html/rfc9110#section-15.3.3) — the protocol contract: acceptance is noncommittal, and the response ought to describe status and point to a status monitor
-- [Product Agent Marketplace — duplicate dispute executions during cron-to-event migration](https://razorpay.slack.com/archives/C0A94EJ38NP/p1786357202255279?thread_ts=1786356982.507259) — 21 merchants were processed by both active paths before the cron path was disabled
-- [Product Agent Marketplace — moving cart recovery from polling to events](https://razorpay.slack.com/archives/C0A94EJ38NP/p1786346248385549?thread_ts=1786345999.831889) — an internal case where the polling-based cart agent locked about 10% of the time
+- Product Agent Marketplace — duplicate dispute executions during cron-to-event migration — 21 merchants were processed by both active paths before the cron path was disabled
+- Product Agent Marketplace — moving cart recovery from polling to events — an internal case where the polling-based cart agent locked about 10% of the time
 - [AWS Prescriptive Guidance — publish-subscribe pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/publish-subscribe.html) — an official overview of asynchronous event distribution, trade-offs, and failure modes
-- [AI Daily Digest runtime failure in `#ai-code-champions`](https://razorpay.slack.com/archives/C08BU395ZEJ/p1784612067110319) — a cloud schedule correctly skipped when its browser bridge and templates existed only on the local device
+- AI Daily Digest runtime failure in `#ai-code-champions` — a cloud schedule correctly skipped when its browser bridge and templates existed only on the local device
 - [GitHub Docs — GitHub-hosted runners](https://docs.github.com/en/actions/concepts/runners/github-hosted-runners) — an official example of jobs executing on a separate hosted machine
-- [Product AI Labs — a shipped daily-health loop](https://razorpay.slack.com/archives/C0A7B848RS7/p1782211644575319) — internal example of a scheduled health skill with Slack delivery and durable history
+- Product AI Labs — a shipped daily-health loop — internal example of a scheduled health skill with Slack delivery and durable history
 - [Loops for PMs — Aakash Gupta](https://www.news.aakashg.com/p/loops-pms) — a current PM-oriented treatment of trigger, skill, maker, checker, gate, and state
 - [Anthropic on scheduled tasks and triggers](https://www.anthropic.com/) — the official patterns for trigger-shaped agent work
 - [Simon Willison — designing agentic loops](https://simonwillison.net/2025/Oct/15/designing-agentic-loops/) — for why "single-shot, human in the loop" is the safer default than multi-step autonomous chains

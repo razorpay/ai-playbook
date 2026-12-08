@@ -280,7 +280,7 @@ The raw capture preserves what the source actually said. The proposed diff makes
 
 Automation starts one step earlier than the schedule: deciding which conversations may become durable source material. This matters when product decisions, merchant feedback, partner discussions, or launch coordination happen in an external chat rather than a tool your wiki can already read. The same boundary supports the [NIST Privacy Framework](https://www.nist.gov/privacy-framework) goal of identifying and managing privacy risk while building useful services.
 
-Razorpay now has an [announced WhatsApp-to-Slack bridge for the DEPA organisation](https://razorpay.slack.com/archives/C3GF5LWJK/p1786513633115819?thread_ts=1786513633.115819). The announcement says it copies only messages sent after the bridge joins a group, creates a Slack channel for the Razorpay participants, and does not reach past history or personal chats. Follow the current owner guidance for setup; this chapter deliberately does not repeat the live number or turn one organisation's rollout into a company-wide default.
+Razorpay now has an announced WhatsApp-to-Slack bridge for the DEPA organisation. The announcement says it copies only messages sent after the bridge joins a group, creates a Slack channel for the Razorpay participants, and does not reach past history or personal chats. Follow the current owner guidance for setup; this chapter deliberately does not repeat the live number or turn one organisation's rollout into a company-wide default.
 
 Before connecting any recurring conversation source, fill this card:
 
@@ -326,7 +326,7 @@ Before enabling the schedule, run four drills: an empty capture, the same source
 
 NotebookLM is useful while one person is exploring a bounded set of documents. It becomes a bottleneck when the same context should power a pod's questions, RCA work, monthly reviews, or analytics workflows — but only one person's notebook can use it.
 
-For analytics pods, Razorpay's current promotion path is the [`analytics-knowledge-hub` guide](https://docs.google.com/document/d/1mIMQx2pXFQ11AMUnNeA0pVOj5QgDzVHV1f4-x_vSD90/edit?usp=sharing) and the central [`analytics-knowledge` repository](https://github.com/razorpay-ai-tools/analytics-knowledge). The repository keeps one folder per pod, small answer-first topic files, source metadata, an index, and a search graph. Cross-border is the first live pilot.
+For analytics pods, Razorpay's current promotion path is the `analytics-knowledge-hub` guide (ask in `#ai-help` for the link) and the central [`analytics-knowledge` repository](https://github.com/razorpay-ai-tools/analytics-knowledge). The repository keeps one folder per pod, small answer-first topic files, source metadata, an index, and a search graph. Cross-border is the first live pilot.
 
 Promote a notebook only when:
 
@@ -522,13 +522,13 @@ Shared wikis compound much harder than personal ones (the value scales with the 
 - [Appendix N.1 — KB-driven development](../../appendices/N-methodologies/N1-kb-driven-development.md) — the long-form discipline; if you're hooked, this is where to go deeper
 - [Appendix N.7 — The minimum viable wiki](../../appendices/N-methodologies/N7-minimum-viable-wiki.md) — the developer-shaped version of this recipe; same shape, different harness
 - [Karpathy's LLM Wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) — the manifesto that named this pattern
-- [An internal unattended-wiki workflow in `#ai-code-champions`](https://razorpay.slack.com/archives/C08BU395ZEJ/p1786362566269309?thread_ts=1786362566.269309) — daily raw capture, proposed tasks, approval gates, and an action receipt in practice
+- An internal unattended-wiki workflow in `#ai-code-champions` — daily raw capture, proposed tasks, approval gates, and an action receipt in practice
 - [G.25 — Prompt injection](../../belts/03-green/c-guardrails/G25-prompt-injection.md) — why text fetched from outside the workflow remains data rather than instructions
-- [Analytics Knowledge Hub guide](https://docs.google.com/document/d/1mIMQx2pXFQ11AMUnNeA0pVOj5QgDzVHV1f4-x_vSD90/edit?usp=sharing) — current internal setup and NotebookLM export path for analytics pods
+- Analytics Knowledge Hub guide (internal Google Doc; ask in `#ai-help` for the link) — current internal setup and NotebookLM export path for analytics pods
 - [Analytics Knowledge repository](https://github.com/razorpay-ai-tools/analytics-knowledge) — central pod folders and the Cross-border pilot
 - [GBrain Guide for PMs](https://aidocs.concierge.razorpay.com/app/d/doc_f4epenromq36auvd) — current Razorpay-specific setup and maintenance guidance
 - [GBrain](https://github.com/garrytan/gbrain) — official source for the retrieval/synthesis model and public documentation
 - [Razorpay Docs](https://docs.razorpay.com/) — the live human, search, assistant, and coding-agent-facing product surface
-- [Product Design — agent-readable Docs homepage review](https://razorpay.slack.com/archives/C07KLQKSB6U/p1785410814261309) — intent-first navigation, zero-depth references, and the agent-reader requirement before launch
-- [Prod Bulletin — Razorpay Docs launch](https://razorpay.slack.com/archives/C2NVBTWF6/p1788265422625329) — rollout scope, human/agent traffic, assistant, search, and CSAT denominators
+- Product Design — agent-readable Docs homepage review — intent-first navigation, zero-depth references, and the agent-reader requirement before launch
+- Prod Bulletin — Razorpay Docs launch — rollout scope, human/agent traffic, assistant, search, and CSAT denominators
 - [Anthropic — Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — representative tasks, outcome graders, trial evidence, and failure analysis

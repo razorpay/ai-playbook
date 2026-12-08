@@ -41,7 +41,7 @@ curl -fsSL https://get-claude.dev.razorpay.in/setup.sh | bash
 
 These are not part of Quest W-0. Install them only after Claude Code opens cleanly.
 
-Before installing either add-on, confirm that GitHub opens both [`razorpay/claude-plugins`](https://github.com/razorpay/claude-plugins) and [`razorpay/self-serve-analytics`](https://github.com/razorpay/self-serve-analytics). If either repository says you do not have access, route the request through [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD); setup cannot repair missing repository access.
+Before installing either add-on, confirm that GitHub opens both [`razorpay/claude-plugins`](https://github.com/razorpay/claude-plugins) and [`razorpay/self-serve-analytics`](https://github.com/razorpay/self-serve-analytics). If either repository says you do not have access, route the request through `#ai-help`; setup cannot repair missing repository access.
 
 **PM tracer for the AI Adoption Leaderboard:**
 
@@ -68,7 +68,7 @@ Inside Claude, run `/analytics-setup`, then `/analytics-onboard`. Use `/analytic
 
 If either box fails, update the marketplace, restart Claude Code, and rerun the relevant setup or doctor command. Follow the command's exact fix before escalating in `#ai-help`.
 
-Native Windows caveat: the analytics plugin currently assumes a Unix-like surface (`bash`, `python3`, shell-launched connectors, and POSIX locking for tracing). If you are on Windows, do **not** try to hand-port it; ask in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) for the approved WSL2 or remote Linux path before installing.
+Native Windows caveat: the analytics plugin currently assumes a Unix-like surface (`bash`, `python3`, shell-launched connectors, and POSIX locking for tracing). If you are on Windows, do **not** try to hand-port it; ask in `#ai-help` for the approved WSL2 or remote Linux path before installing.
 
 ---
 
@@ -118,7 +118,7 @@ The in-repo `setup-verify` directory is a reference definition, not proof of an 
 }
 ```
 
-The setup script writes this for you. Don't hand-edit unless [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) walks you through it.
+The setup script writes this for you. Don't hand-edit unless `#ai-help` walks you through it.
 
 ---
 
@@ -126,19 +126,19 @@ The setup script writes this for you. Don't hand-edit unless [`#ai-help`](https:
 
 | If you need… | Channel |
 |---|---|
-| Setup, access, troubleshooting | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) |
-| Razorpay devstack / local env | [`#devstack-onboarding-support`](https://razorpay.slack.com/archives/C08T27QH5L4) |
-| Cowork desktop app | [`#cowork-help`](https://razorpay.slack.com/archives/C0B0G3NGLP6) |
-| Show what you built / read AI wins | [`#ai-bulletin`](https://razorpay.slack.com/archives/C08NRSW1BUZ) |
-| Code-craft for AI tooling | [`#ai-code-champions`](https://razorpay.slack.com/archives/C08BU395ZEJ) |
-| Skills to use / contribute | [`#rzp-claude-skills`](https://razorpay.slack.com/archives/C0ABFFW6XNW), [`#devex-skills`](https://razorpay.slack.com/archives/C0A8QFH9KEF) |
-| Cohort, show-and-tell | [`#product-ai-labs`](https://razorpay.slack.com/archives/C0A7B848RS7) |
-| Design system / Blade | [`#design-system`](https://razorpay.slack.com/archives/CMQ3RBHEU), [`#experience_fe_core`](https://razorpay.slack.com/archives/C01H13RTF8V) |
-| AI in design practice | [`#ai-in-design`](https://razorpay.slack.com/archives/C08P2EU96EP) |
-| PM + marketing AI | [`#ai-pmm`](https://razorpay.slack.com/archives/C09L2VBR2UD) |
-| MCP / internal connectors | [`#mcp-dev`](https://razorpay.slack.com/archives/C08PEUVAZ1B) |
-| Devex platform (codegen, tests) | [`#developer-experience`](https://razorpay.slack.com/archives/C08DS8AE7T8) |
-| API design / council | [`#api_council`](https://razorpay.slack.com/archives/C0168DC4DCZ) |
+| Setup, access, troubleshooting | `#ai-help` |
+| Razorpay devstack / local env | `#devstack-onboarding-support` |
+| Cowork desktop app | `#cowork-help` |
+| Show what you built / read AI wins | `#ai-bulletin` |
+| Code-craft for AI tooling | `#ai-code-champions` |
+| Skills to use / contribute | `#rzp-claude-skills`, `#devex-skills` |
+| Cohort, show-and-tell | `#product-ai-labs` |
+| Design system / Blade | `#design-system`, `#experience_fe_core` |
+| AI in design practice | `#ai-in-design` |
+| PM + marketing AI | `#ai-pmm` |
+| MCP / internal connectors | `#mcp-dev` |
+| Devex platform (codegen, tests) | `#developer-experience` |
+| API design / council | `#api_council` |
 
 Full directory in [Appendix F](../F-slack-channels/README.md). When in doubt about which channel to ask in, ask in `#ai-help` and let it route.
 
@@ -146,18 +146,18 @@ Full directory in [Appendix F](../F-slack-channels/README.md). When in doubt abo
 
 ## Escalation roles — public first
 
-The names below explain ownership; they are not first-contact shortcuts. Start in the public route so the question and fix remain searchable. Contact a role-holder directly only when that channel routes you there.
+The roles below explain ownership; they are not first-contact shortcuts. Current holders are listed in the program tracker. Start in the public route so the question and fix remain searchable. Contact a role-holder directly only when that channel routes you there.
 
-| Role | Current holder | Start here |
-|---|---|---|
-| Program lead | Bhanu Prakash (`@Bhanu Prakash Rayapati`) | the relevant public channel; use `#ai-help` if you are unsure or the issue is unresolved |
-| Engineering co-lead | Kaushik Bhat (`@kb`) | `#developer-experience` for tooling, infrastructure, or devex platform questions |
-| Setup script owner | Prafulla Anurag (`@prafulla`) | `#ai-help` with the redacted setup output and what rerunning the script changed |
-| Usage cap / quota | `@RKV` | `#ai-help` with the exact limit error and manager approval for an approved exception |
-| Design transformation | Saurabh Soni (`@Saurabh Soni`) | `#ai-in-design` for design-track friction |
-| Compass plugin (co-owned) | Aravinth P K (`@Aravinth P K`) + Vaibhav Dhir (`@Dhir`) | `#rzp-claude-skills` or `#devex-skills` for plugin updates, skill failures, or contributions |
-| Blade design-system leads | Saurabh Soni + Varun Achar (`@Varun Achar`) | `#design-system` for Blade compliance edge cases |
-| Playbook author | Vaibhav Dhir (`@Dhir`) | `#ai-help` with the stale line and a better source |
+| Role | Start here |
+|---|---|
+| Program lead | the relevant public channel; use `#ai-help` if you are unsure or the issue is unresolved |
+| Engineering co-lead | `#developer-experience` for tooling, infrastructure, or devex platform questions |
+| Setup script owner | `#ai-help` with the redacted setup output and what rerunning the script changed |
+| Usage cap / quota | `#ai-help` with the exact limit error and manager approval for an approved exception |
+| Design transformation | `#ai-in-design` for design-track friction |
+| Compass plugin (co-owned) | `#rzp-claude-skills` or `#devex-skills` for plugin updates, skill failures, or contributions |
+| Blade design-system leads | `#design-system` for Blade compliance edge cases |
+| Playbook author | `#ai-help` with the stale line and a better source |
 
 Escalation order: post the full redacted context publicly, follow the channel's routing, then DM only if that route explicitly asks you to. See [§0.6 — Meet the people](../../prologue/06-people-and-pocs.md).
 
@@ -186,12 +186,12 @@ Escalation order: post the full redacted context publicly, follow the channel's 
 | LLM gateway | `https://llm-gateway.razorpay.com` |
 | Settings file location | `~/.claude/settings.json` |
 | MyAccess portal | [myaccess.microsoft.com](https://myaccess.microsoft.com) |
-| Canonical rollout thread | [`#engineering-all` p1774334791951129](https://razorpay.slack.com/archives/C06GNML2QJF/p1774334791951129) |
+| Canonical rollout thread | `#engineering-all` |
 | Anthropic pricing | [platform.claude.com/docs/.../pricing](https://platform.claude.com/docs/en/about-claude/pricing) |
 
 ---
 
-*Last reviewed: 2026-08-22. If anything on this card is stale, ping [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) and it gets patched in the next revision.*
+*Last reviewed: 2026-08-22. If anything on this card is stale, ping `#ai-help` and it gets patched in the next revision.*
 
 ---
 

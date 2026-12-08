@@ -23,7 +23,7 @@ Installation is where many new builders lose half a day. Not because they are ba
 
 White Belt uses the supported setup path. Your job is to run it, read the output, and verify the pieces. Your job is not to become a package-manager expert on day one.
 
-> **Choose your provisioned route first.** If support has not moved you to Claude Team or Claude Max, this chapter's LiteLLM path mirrors the [org-wide rollout announcement](https://razorpay.slack.com/archives/C06GNML2QJF/p1774334791951129) from 2026-03-24. If support explicitly provisioned Team or Max, use [Y.8's route chooser](../02-yellow/Y08-litellm-and-enterprise.md#choose-your-current-route) and the current SOP they sent instead. Do not apply the LiteLLM settings below to a different route.
+> **Choose your provisioned route first.** If support has not moved you to Claude Team or Claude Max, this chapter's LiteLLM path mirrors the org-wide rollout announcement from 2026-03-24. If support explicitly provisioned Team or Max, use [Y.8's route chooser](../02-yellow/Y08-litellm-and-enterprise.md#choose-your-current-route) and the current SOP they sent instead. Do not apply the LiteLLM settings below to a different route.
 
 ---
 
@@ -61,7 +61,7 @@ This is why setup has to be boring and pinned.
 ### Step 1 — Get access (everyone)
 
 1. Open [myaccess.microsoft.com](https://myaccess.microsoft.com), search **"Claude AI"**, submit the request.
-2. Ask your manager to approve it (under Approvals in MyAccess). If your manager is OOO, post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) and tag `@techit` — admins bypass the approval after a short delay.
+2. Ask your manager to approve it (under Approvals in MyAccess). If your manager is OOO, post in `#ai-help` and tag `@techit` — admins bypass the approval after a short delay.
 3. Wait ~30–40 minutes after approval for Azure AD sync. If Claude.ai still shows you on a "Free Plan" after that window, sync is still catching up; give it another 15 minutes before re-routing.
 4. Install **Claude Desktop** from Self Service (Mac). Treat this as the enterprise seat / SSO check for chat and co-work — not the code path.
 5. Go to [claude.ai](https://claude.ai), sign in with SSO → Razorpay email + MFA. You should see your org workspace.
@@ -220,7 +220,7 @@ The repository's [`setup-verify`](../../skills/setup-verify/README.md) directory
 
 These are the ten shapes the support channel sees most often. Each has a known fix — try the fix before re-routing.
 
-**1. Manager OOO blocks your MyAccess approval.** Symptom: you submitted the access request, manager is on leave, nothing moves. Fix: post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with `@techit` tagged and a one-line "manager OOO, requesting bypass." Admins bulk-approve in batches; expect ~1 hour business-time, then a fresh ~40-minute Azure AD sync window.
+**1. Manager OOO blocks your MyAccess approval.** Symptom: you submitted the access request, manager is on leave, nothing moves. Fix: post in `#ai-help` with `@techit` tagged and a one-line "manager OOO, requesting bypass." Admins bulk-approve in batches; expect ~1 hour business-time, then a fresh ~40-minute Azure AD sync window.
 
 **2. "Free Plan" showing on claude.ai after approval.** Symptom: MyAccess says approved, but claude.ai shows you on the Free Plan. Fix: wait. Azure AD sync takes ~30–40 minutes after approval, sometimes longer. If you are past 60 minutes, re-route in `#ai-help`.
 
@@ -237,7 +237,7 @@ Then re-run the setup script and **restart your terminal**. The new script auto-
 
 **4. `claude` errors with `401 authentication_error` after a laptop restart.** Cause: LiteLLM OAuth token expired or rotated. Fix: re-run the setup script. It re-mints a fresh key into `~/.claude/settings.json`.
 
-**5. LiteLLM account or model access is not enrolled.** Symptom: setup ran, but Claude Code says the LiteLLM account/key is not enrolled, the model is not enabled, or `key_model_access_denied` appears for current models. Cause: the Claude.ai enterprise seat and the LiteLLM gateway key are related but separate; the setup script cannot approve a missing gateway enrollment or model grant by itself. First read the full error. If it says `This key can only access models=[...]` and ends with `Tried to access <model>`, your key is enrolled but Claude Code selected a route outside that list; the leading `Please run /login` is misleading. Inside Claude Code, run `/model <exact-enabled-route>` using a route named in the error. If an approved route you need is absent, open `https://llm-gateway.razorpay.com/auth/`, click **Add Models**, enable it, wait two to three minutes, then restart Claude Code. Ask in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) only when the account/key is not enrolled or an approved route cannot be enabled.
+**5. LiteLLM account or model access is not enrolled.** Symptom: setup ran, but Claude Code says the LiteLLM account/key is not enrolled, the model is not enabled, or `key_model_access_denied` appears for current models. Cause: the Claude.ai enterprise seat and the LiteLLM gateway key are related but separate; the setup script cannot approve a missing gateway enrollment or model grant by itself. First read the full error. If it says `This key can only access models=[...]` and ends with `Tried to access <model>`, your key is enrolled but Claude Code selected a route outside that list; the leading `Please run /login` is misleading. Inside Claude Code, run `/model <exact-enabled-route>` using a route named in the error. If an approved route you need is absent, open `https://llm-gateway.razorpay.com/auth/`, click **Add Models**, enable it, wait two to three minutes, then restart Claude Code. Ask in `#ai-help` only when the account/key is not enrolled or an approved route cannot be enabled.
 
 **6. `exceeded budget for model=claude-opus-4-6` or `claude-opus-4-7`.** Cause: the named enabled frontier model has reached its LiteLLM per-model cap. `Exceeded budget` is quota wording, not proof that the route retired. Fix: check the LiteLLM usage view and move routine work to a lower-cost enabled route such as Sonnet, an approved GPT route, or an approved open-weight model. Do not switch to Opus 4.8 solely because the error names 4.6 or 4.7; 4.8 can have its own cap. If the route is absent from your enabled-model list or returns `key_model_access_denied`, follow failure mode #5. If the error says your total user budget is exhausted, follow failure mode #7.
 
@@ -294,9 +294,9 @@ For the print-this-and-stick-it-on-your-monitor version:
 | LiteLLM gateway URL | `https://llm-gateway.razorpay.com` |
 | LiteLLM settings file | `~/.claude/settings.json` |
 | MyAccess portal | [myaccess.microsoft.com](https://myaccess.microsoft.com) |
-| Support channel | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) |
-| Cohort + show-and-tell | [`#product-ai-labs`](https://razorpay.slack.com/archives/C0A7B848RS7) |
-| Canonical rollout thread | [Step-by-step in `#engineering-all`](https://razorpay.slack.com/archives/C06GNML2QJF/p1774334791951129) |
+| Support channel | `#ai-help` |
+| Cohort + show-and-tell | `#product-ai-labs` |
+| Canonical rollout thread | Step-by-step in `#engineering-all` |
 | Pricing reference | [Anthropic pricing docs](https://platform.claude.com/docs/en/about-claude/pricing) |
 
 *Last reviewed: 2026-09-10. If any value here is stale, ping `#ai-help` and this row gets refreshed.*

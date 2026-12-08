@@ -147,7 +147,7 @@ Use a task from today rather than designing a perfect tool stack in the abstract
 
 Before the next chapter, log in to one general surface and confirm one approved context path that your actual workflow needs. Do not enable every connector just because it exists. PM/Product readers can add Analytics Agent or PM Tracer when their workflow or programme requires it; neither is a prerequisite for the rest of Ops 101.
 
-If installation, access, or laptop policy blocks the test, ask in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD). Do not brute-force a permission problem.
+If installation, access, or laptop policy blocks the test, ask in `#ai-help`. Do not brute-force a permission problem.
 
 ---
 

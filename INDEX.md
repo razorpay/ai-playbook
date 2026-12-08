@@ -4,7 +4,7 @@
 >
 > **How to read this.** Pick the door below that matches where you are. Each belt has required modules, hands-on quests, and a boss-fight capstone. You earn the next belt by *shipping*, not by reading.
 >
-> **Status.** v0.73 · last reviewed 2026-09-10 · drafted end-to-end. Pairs with `manifest.yml`, `slugs.yml`, the Starlight hub, [`CONTRIBUTING.md`](./CONTRIBUTING.md), and [`ROADMAP.md`](./ROADMAP.md). Version history → [`CHANGELOG.md`](./CHANGELOG.md).
+> **Status.** v0.74 · last reviewed 2026-12-08 · drafted end-to-end. Pairs with `manifest.yml`, `slugs.yml`, the Starlight hub, [`CONTRIBUTING.md`](./CONTRIBUTING.md), and [`ROADMAP.md`](./ROADMAP.md). Version history → [`CHANGELOG.md`](./CHANGELOG.md).
 
 ---
 
@@ -57,7 +57,7 @@ Three doors, one source of truth.
 |---|---|---|
 | **Markdown source** | Diff-review, search, hand-edit, contribute back. | The repository root: `foundation/`, `prologue/`, `belts/`, `appendices/`. |
 | **HTML hub** | Browseable navigation, sponsor / new-reader walkthroughs, link-sharing. | `hub/` — generated from the Markdown via Starlight. |
-| **Skill definitions** | Inspect reusable workflow contracts, guardrails, and output shapes. | `skills/` — reference implementations in this repo, not a current Compass install contract. Confirm the supported runnable distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD). |
+| **Skill definitions** | Inspect reusable workflow contracts, guardrails, and output shapes. | `skills/` — reference implementations in this repo, not a current Compass install contract. Confirm the supported runnable distribution in `#ai-help`. |
 
 ---
 
@@ -242,7 +242,7 @@ Pick the highest-leverage entry from your agent diary. Configure it end-to-end (
 ### Quests (both required)
 
 **🎮 [Quest W-0 — Turn GREEN](belts/01-white/quest-W0-turn-green.md) [drafted].**
-Run the W.5 setup flow, then capture the direct seven-check gate: Git, Node, pnpm, Claude Code, LiteLLM configuration, no retired Vertex configuration, and a prompt round-trip. Resolve every YELLOW or RED; if one focused fix does not unblock you, route to [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with the redacted failed command and what you tried.
+Run the W.5 setup flow, then capture the direct seven-check gate: Git, Node, pnpm, Claude Code, LiteLLM configuration, no retired Vertex configuration, and a prompt round-trip. Resolve every YELLOW or RED; if one focused fix does not unblock you, route to `#ai-help` with the redacted failed command and what you tried.
 *Success criteria:* seven-row evidence table, all checks ✅.
 
 **🎮 [Quest W-1 — The HelloRazorpay commit](belts/01-white/quest-W1-hello-razorpay.md) [drafted].**
@@ -652,4 +652,4 @@ Contributing to the playbook (design principles, production plan, content rules,
 
 ---
 
-*Designed to be a living document. Pull requests welcome. Last reviewed 2026-09-10.*
+*Designed to be a living document. Pull requests welcome. Last reviewed 2026-12-08.*

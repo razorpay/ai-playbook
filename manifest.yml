@@ -1,6 +1,6 @@
 
-version: "0.73-alpha"
-updated: "2026-09-10"
+version: "0.74-alpha"
+updated: "2026-12-08"
 source_of_truth: "frontmatter"
 status_values: ["drafted", "in-progress", "planned", "deprecated"]
 

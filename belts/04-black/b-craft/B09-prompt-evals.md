@@ -418,9 +418,9 @@ B.10 (*Cost attribution + observability at scale*) extends G.20's daily-loop obs
 - [Razorpay Actions #201 — fail the shared action on semantic Claude errors](https://github.com/razorpay/actions/pull/201)
 - [Post-merge caller receipt — semantic guard and successful agent result](https://github.com/razorpay/rewards-procurement/actions/runs/33722085861)
 - [QuoteBench — How matched scores can hide command-path failures](https://arxiv.org/abs/2608.13547)
-- [Razorpay SSA — evaluator self-comparison caught by a forbidden-path assertion](https://razorpay.slack.com/archives/C0A98PQTJH4/p1786634385695289)
+- Razorpay SSA — evaluator self-comparison caught by a forbidden-path assertion
 - [Mukherjee, Bali & Sitaram — Measuring cross-lingual policy retention in tool-using agents](https://arxiv.org/abs/2608.11110)
-- [Razorpay Agent Studio — subscription-recovery language quality and cohort signal](https://razorpay.slack.com/archives/C0A94EJ38NP/p1786424673904999?thread_ts=1786424483.840939)
+- Razorpay Agent Studio — subscription-recovery language quality and cohort signal
 - [Aakash Gupta with Daniel McKinnon — How to build your first AI eval](https://www.news.aakashg.com/p/how-to-build-your-first-eval)
 - [Razorpay Design Quality Agent — versioned context and regression eval sets](https://github.com/razorpay/claude-plugins/pull/987)
 - [The in-repo skill test-cases.md files](../../../skills/) — examples of acceptance-scenario writing

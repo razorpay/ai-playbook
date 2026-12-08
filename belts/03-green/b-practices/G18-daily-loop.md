@@ -184,7 +184,7 @@ What the agent does *not* do:
 
 ## Close the loop with browser-backed verification
 
-Razorpay teams are already using `agent-browser` for real Chrome UAT and production-safe read verification. One [internal UAT example](https://razorpay.slack.com/archives/C08NRSW1BUZ/p1781118753601019) turned an E2E test-case file plus a staging URL into a pass/fail report with screenshots and saved about an hour on a medium feature. A later [Dashboard migration PR](https://github.com/razorpay/dashboard/pull/22197) used it to compare migrated reads with their REST equivalents. This is no longer a demo-only pattern.
+Razorpay teams are already using `agent-browser` for real Chrome UAT and production-safe read verification. One internal UAT example turned an E2E test-case file plus a staging URL into a pass/fail report with screenshots and saved about an hour on a medium feature. A later [Dashboard migration PR](https://github.com/razorpay/dashboard/pull/22197) used it to compare migrated reads with their REST equivalents. This is no longer a demo-only pattern.
 
 Use it when your team image or plugin already provides the approved browser skill. Do not add a new global dependency to a product repo just to run one check; follow the team's installation path.
 

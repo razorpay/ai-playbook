@@ -117,7 +117,7 @@ If any of those land wrong, see [W.5 common failure modes](W05-installing-the-st
 
 ## What to share when asking for help
 
-When you post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD), share:
+When you post in `#ai-help`, share:
 
 - the command you ran;
 - the non-sensitive error text (status code + short message);

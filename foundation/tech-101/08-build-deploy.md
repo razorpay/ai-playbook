@@ -201,7 +201,7 @@ This is also why preview environments are such a leverage point for non-engineer
 **Previous:** [← 0A.7 Git, conceptually](07-git-concepts.md) · **Next:** [→ 0A.9 Tests](09-tests.md)
 
 **Further reading**
-- [Razorpay Product Function — Reliability 101 (2 September 2026)](https://razorpay.slack.com/archives/C3GF5LWJK/p1788338964833349) — the Product-team session connecting NFRs, detection, SLOs, canaries, rollback speed, and blast radius
+- Razorpay Product Function — Reliability 101 (2 September 2026) — the Product-team session connecting NFRs, detection, SLOs, canaries, rollback speed, and blast radius
 - [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/) — how user journeys and measurable indicators become reliability objectives
 - [Google SRE Workbook — Canarying Releases](https://sre.google/workbook/canarying-releases/) — why canaries need representative traffic, evaluation, and an explicit rollout decision
 - [Atlassian — CI/CD intro](https://www.atlassian.com/continuous-delivery/continuous-integration) — the cleanest plain-language overview of CI and CD as separable practices

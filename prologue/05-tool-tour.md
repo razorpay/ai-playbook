@@ -112,7 +112,7 @@ If you only remember one thing: **Claude Code is the one you live in.** Everythi
 
 **The feel:** You won't open a separate Compass app; you will see whichever extensions the installed version loads inside Claude Code. Run `/help` and inspect the installed plugin sources for the current runtime inventory. Do not infer an available command from an example elsewhere in the playbook.
 
-**When to reach for it:** You don't reach for it. You install it once in [W.7 — Compass plugin](../belts/01-white/W07-compass-plugin.md), then it stays available inside Claude Code. Questions go to [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+**When to reach for it:** You don't reach for it. You install it once in [W.7 — Compass plugin](../belts/01-white/W07-compass-plugin.md), then it stays available inside Claude Code. Questions go to `#ai-help`.
 
 ---
 

@@ -35,7 +35,7 @@ This keeps the playbook honest. A curious PM may belong at White Belt for coding
 
 ## Belts are not the PM L1–L5 rubric
 
-Razorpay Product also has a [PM-specific AI-proficiency framework](https://razorpay.slack.com/archives/C3GF5LWJK/p1781861706163579). It answers a different question from this page.
+Razorpay Product also has a PM-specific AI-proficiency framework. It answers a different question from this page.
 
 | System | Question it answers | Evidence to use |
 |---|---|---|
@@ -47,7 +47,7 @@ Do not invent a conversion table. Yellow Belt does not mean L2; Black Belt does 
 Use two questions:
 
 1. **Placing yourself in the curriculum?** Use the boss-fight rule on this page.
-2. **Discussing PM AI proficiency?** Use the published L1–L5 criteria. Treat the adoption dashboard as [one input, not the rubric itself](https://razorpay.slack.com/archives/C3GF5LWJK/p1783005081457329).
+2. **Discussing PM AI proficiency?** Use the published L1–L5 criteria. Treat the adoption dashboard as one input, not the rubric itself.
 
 The published ladder is PM-specific. Do not assume its labels apply unchanged to Design, Engineering, or another function.
 

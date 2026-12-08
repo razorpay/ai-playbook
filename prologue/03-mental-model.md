@@ -139,7 +139,7 @@ When you type a question in Claude Code, the harness does not have a tiny model 
 
 Why a centralised gateway and not a provider API directly? Three reasons, all practical:
 
-1. **Centralised billing and quota.** Razorpay buys model capacity once and shares it across builders. Your prompts are billed against an org-managed budget, not your personal credit card. You never paste an Anthropic API key. LiteLLM is the source of truth for the current total cap and any model-family sublimits, even when the claude.ai usage page shows a different number. Those caps can change with platform policy and spend controls, so treat the number in the gateway error as authoritative. If an exception is approved for your work, route it through [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with manager approval visible.
+1. **Centralised billing and quota.** Razorpay buys model capacity once and shares it across builders. Your prompts are billed against an org-managed budget, not your personal credit card. You never paste an Anthropic API key. LiteLLM is the source of truth for the current total cap and any model-family sublimits, even when the claude.ai usage page shows a different number. Those caps can change with platform policy and spend controls, so treat the number in the gateway error as authoritative. If an exception is approved for your work, route it through `#ai-help` with manager approval visible.
 2. **Observability.** Every request lands in the LiteLLM dashboard with cost, model, latency, and tokens. That is how the program understands what is being built, what is expensive, and where to invest.
 3. **Routing and policy.** The gateway can swap models, add fallbacks, and enforce policy without every builder editing their config.
 
@@ -208,7 +208,7 @@ The setup-verify skill (your first boss fight at White Belt) checks each of thes
 Three worked examples, increasingly nasty, each resolved using the layer vocabulary:
 
 **"Claude isn't responding, it just hangs."**
-*Likely Layer 3.* The LiteLLM key may have rotated, or network egress is being filtered. Re-run the setup script to re-mint the key. If that fails, you're in Layer 2 / network territory — post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with your traceroute.
+*Likely Layer 3.* The LiteLLM key may have rotated, or network egress is being filtered. Re-run the setup script to re-mint the key. If that fails, you're in Layer 2 / network territory — post in `#ai-help` with your traceroute.
 
 **"I typed a slash-command and Claude said the skill doesn't exist."**
 *Layer 4.* Either the Compass plugin isn't installed, or it's installed but the skills didn't sync. Run the version-verification script (Appendix B) to compare your local plugin version against the expected one.

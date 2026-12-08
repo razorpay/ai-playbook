@@ -65,7 +65,7 @@ Ops 101 recipes live near this appendix conceptually, even when their first vers
 
 ## Reference skill entries
 
-These seven maintained definitions document how reusable playbook workflows should behave. They live in this repository for inspection and contribution; their presence here does not mean an equivalent command is installed in Compass. Before asking a learner to invoke one, confirm the current supported distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+These seven maintained definitions document how reusable playbook workflows should behave. They live in this repository for inspection and contribution; their presence here does not mean an equivalent command is installed in Compass. Before asking a learner to invoke one, confirm the current supported distribution in `#ai-help`.
 
 ### Skill: setup-verify
 
@@ -224,7 +224,7 @@ That order matters. Automating a vague workflow makes the vagueness faster.
 
 Keep a recipe local while it is still being shaped. Once other PODs are expected to install or copy it, graduate it into the shared skills distribution path instead of passing around a zip, a DM, or a personal dotfiles folder.
 
-At Razorpay today, the observed shared home for org-distributed skills is `razorpay/agent-skills`. Use [`#devex-skills`](https://razorpay.slack.com/archives/C0A8QFH9KEF) for repo placement, review-path, and policy questions; use [`#rzp-claude-skills`](https://razorpay.slack.com/archives/C0ABFFW6XNW) for discovery and adoption once the skill is ready for other teams to try.
+At Razorpay today, the observed shared home for org-distributed skills is `razorpay/agent-skills`. Use `#devex-skills` for repo placement, review-path, and policy questions; use `#rzp-claude-skills` for discovery and adoption once the skill is ready for other teams to try.
 
 Copy this graduation check before you publish:
 
