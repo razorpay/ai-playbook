@@ -48,7 +48,7 @@ The playbook is drafted end-to-end and hosted as a live site at **[razorpay.gith
 - Staff+ Council: six chapters and the charter template.
 - Appendices A through N, with Appendix E kept as a drafted skeleton and Appendix M still planned. The drafted set includes the live Slack channel directory (F), the named role-holder roster (in §0.6), the Day-1 quick reference card (H.7), and the root changelog as Appendix K.
 - Seven Claude Code reference definitions: `playbook-course`, `setup-verify`, `pre-ship-check`, `blade-compliance-reviewer`, `production-compiler`, `design-intel`, `security-review-subagent`. They document intended workflows; confirm the current runnable distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
-- The Astro Starlight hub at **[razorpay.github.io/ai-playbook](https://razorpay.github.io/ai-playbook/)**, auto-deployed on every merge to `master` with PR-preview builds.
+- The Astro Starlight hub at **[razorpay.github.io/ai-playbook](https://razorpay.github.io/ai-playbook/)**, auto-deployed on every merge to `master`.
 - Nine signature SVG diagrams, two legacy SVG aliases, and seven hand-drawn Excalidraw companion illustrations.
 
 **Still in motion:**
