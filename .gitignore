@@ -28,3 +28,4 @@ __pycache__/
 *.log
 .cache/
 tmp/
+.gstack/
