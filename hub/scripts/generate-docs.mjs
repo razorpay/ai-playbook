@@ -11,6 +11,24 @@ const docsDir = path.join(hubRoot, 'src/content/docs');
 const generatedDir = path.join(hubRoot, '.generated/docs');
 const publicDir = path.join(hubRoot, 'public');
 const sidebarPath = path.join(hubRoot, 'src/generated/sidebar.mjs');
+const realRepoRoot = await fs.realpath(repoRoot);
+
+// Manifest paths, slugs and Markdown links arrive through pull requests, so a
+// `../` or absolute value must not reach the rest of the build machine.
+function resolveInside(root, rel) {
+  const resolved = path.resolve(root, rel);
+  const fromRoot = path.relative(root, resolved);
+  if (fromRoot === '..' || fromRoot.startsWith(`..${path.sep}`) || path.isAbsolute(fromRoot)) {
+    throw new Error(`Path escapes ${root}: ${rel}`);
+  }
+  return resolved;
+}
+
+// Reads also resolve symlinks: a pull request can commit one that points out of the repo.
+async function repoFileFor(rel) {
+  const real = await fs.realpath(resolveInside(repoRoot, rel));
+  return resolveInside(realRepoRoot, real);
+}
 const base = process.env.ASTRO_BASE || '/ai-playbook';
 
 const sectionLabels = {
@@ -167,8 +185,8 @@ async function resetGeneratedTree() {
 }
 
 async function writeGeneratedDoc(relOutputPath, content) {
-  const generatedPath = path.join(generatedDir, relOutputPath);
-  const docsPath = path.join(docsDir, relOutputPath);
+  const generatedPath = resolveInside(generatedDir, relOutputPath);
+  const docsPath = resolveInside(docsDir, relOutputPath);
   await fs.mkdir(path.dirname(generatedPath), { recursive: true });
   await fs.mkdir(path.dirname(docsPath), { recursive: true });
   await fs.writeFile(generatedPath, content);
@@ -187,12 +205,12 @@ async function seedDiagramAssets() {
   }
   for (const entry of entries) {
     if (!entry.endsWith('.svg')) continue;
-    await fs.copyFile(path.join(diagramsDir, entry), path.join(outputDir, entry));
+    await fs.copyFile(await repoFileFor(path.join('diagrams', entry)), path.join(outputDir, entry));
   }
 }
 
 async function copyAsset(sourceRel) {
-  const sourcePath = path.join(repoRoot, sourceRel);
+  const sourcePath = await repoFileFor(sourceRel);
   const assetRoot = sourceRel.startsWith('diagrams/') ? 'diagrams' : 'assets';
   const outputRel = path.join(assetRoot, path.basename(sourceRel));
   const outputPath = path.join(publicDir, outputRel);
@@ -412,8 +430,7 @@ function wrapBoldFieldCards(body) {
 }
 
 async function buildChapter(entry, slugByPath, entryBySlug, allChapters) {
-  const sourcePath = path.join(repoRoot, entry.path);
-  const raw = await fs.readFile(sourcePath, 'utf8');
+  const raw = await fs.readFile(await repoFileFor(entry.path), 'utf8');
   const parsed = matter(raw);
   const sourceData = parsed.data || {};
   const merged = { ...sourceData, ...entry };
