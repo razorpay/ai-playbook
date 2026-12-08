@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>v0.73 alpha</strong> · updated 2026-09-10 · source of truth: Markdown<br>
+  <strong>v0.74 alpha</strong> · updated 2026-12-08 · source of truth: Markdown<br>
   <a href="INDEX.md">Master Index</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
@@ -27,7 +27,7 @@ The same Markdown layer powers three consumption surfaces. Pick the one that fit
 |---|---|---|
 | **Read on GitHub** | Skimming, linking, and reading in the same place you work. | Start at [INDEX.md](INDEX.md). Every chapter is a flat Markdown file. |
 | **Browse the hub** | The polished web experience with search, sidebar, and progress markers. | The Astro Starlight site under [`hub/`](hub). See *Run the hub* below. |
-| **Inspect a reusable workflow** | Understanding how a bounded skill should behave before it is distributed. | Start in the [Skills Library](appendices/C-skills-library/README.md). The seven reference definitions live under [`skills/`](skills/); confirm the current runnable distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) rather than assuming Compass ships them. |
+| **Inspect a reusable workflow** | Understanding how a bounded skill should behave before it is distributed. | Start in the [Skills Library](appendices/C-skills-library/README.md). The seven reference definitions live under [`skills/`](skills/); confirm the current runnable distribution in `#ai-help` rather than assuming Compass ships them. |
 
 ## Pick your starting point
 
@@ -37,7 +37,7 @@ The same Markdown layer powers three consumption surfaces. Pick the one that fit
 - **Looking for templates, cards, glossary, or certification policy.** → [Appendices](appendices/).
 - **Senior IC interested in the Council layer.** → [Staff+ Council](belts/05-council/README.md).
 
-If you want a guided walk, use the index or hub today. The repo contains a `playbook-course` reference definition for a stateful Claude Code walk, but it is not currently shipped through Compass; confirm a supported runnable route in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+If you want a guided walk, use the index or hub today. The repo contains a `playbook-course` reference definition for a stateful Claude Code walk, but it is not currently shipped through Compass; confirm a supported runnable route in `#ai-help`.
 
 ## Repository layout
 
@@ -110,7 +110,7 @@ Go to [Actions → Deploy to GitHub Pages](https://github.com/razorpay/ai-playbo
 
 The in-repo [`playbook-course`](skills/playbook-course/) definition specifies how a stateful Claude Code walk should pace the curriculum, read `curriculum.json`, and track progress in a local `LEARNER.md`. It is a reference implementation, not a Compass command currently available to learners.
 
-Use the [Master Index](INDEX.md) or [hub](https://razorpay.github.io/ai-playbook/) for a guided reading route today. Maintainers can inspect the [course-skill notes](skills/playbook-course/README.md); confirm any supported runnable distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) before sharing invocation guidance. A future implementation may record quest and boss-fight claims, but belt awards still follow [Appendix L's reviewer protocol](appendices/L-certification/README.md).
+Use the [Master Index](INDEX.md) or [hub](https://razorpay.github.io/ai-playbook/) for a guided reading route today. Maintainers can inspect the [course-skill notes](skills/playbook-course/README.md); confirm any supported runnable distribution in `#ai-help` before sharing invocation guidance. A future implementation may record quest and boss-fight claims, but belt awards still follow [Appendix L's reviewer protocol](appendices/L-certification/README.md).
 
 ## What's drafted
 

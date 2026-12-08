@@ -271,7 +271,7 @@ Common traps:
 - **Using a general model after validation fails.** A fluent rewrite can reintroduce the same banned term. Fix: apply the validator's named replacement, rerun validation, then review meaning.
 - **Approving strings outside the interface.** Copy fits the spreadsheet but clips, wraps badly, or no longer matches the action. Fix: review every target language in the real component and state.
 
-Why this gate exists: the [2026-09-09 launch audit](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788945586980459) found 290 explicitly banned terms across 14,352 live Checkout translations. The point is not “AI translates now.” It is that product guidance has become executable: approved wording, language-specific rules, deterministic failure, visible provenance, and a human decision at the production boundary. [Unicode CLDR](https://cldr.unicode.org/) is the external standard for locale data; it is useful infrastructure, but Razorpay's product vocabulary and approval rules remain the authority for this workflow.
+Why this gate exists: the 2026-09-09 launch audit found 290 explicitly banned terms across 14,352 live Checkout translations. The point is not “AI translates now.” It is that product guidance has become executable: approved wording, language-specific rules, deterministic failure, visible provenance, and a human decision at the production boundary. [Unicode CLDR](https://cldr.unicode.org/) is the external standard for locale data; it is useful infrastructure, but Razorpay's product vocabulary and approval rules remain the authority for this workflow.
 
 ### DQA review — when the change is a journey, not a component
 
@@ -369,7 +369,7 @@ Run it in this order:
 4. Set the viewport to the narrowest supported breakpoint in an environment that reserves scrollbar width. Scroll the page and check every edge; hidden horizontal overflow can conceal clipping rather than solve it.
 5. Automate stable invariants: rows/count/empty state share the same query, clear restores the intended focus, and the supported viewport has no clipped interactive control. Put the test name and the human proof in the PR notes.
 
-Why this gate exists: a [shipped Slash member-search change](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788837770341879) found all four failures in one small surface — inconsistent state was prevented, focus and announcements were repaired, and a six-pixel layout margin that looked fine with overlay scrollbars clipped the card with a classic scrollbar. The lesson is not “test one operating system.” It is “test the interaction contract under the layout conditions your users actually have.”
+Why this gate exists: a shipped Slash member-search change found all four failures in one small surface — inconsistent state was prevented, focus and announcements were repaired, and a six-pixel layout margin that looked fine with overlay scrollbars clipped the card with a classic scrollbar. The lesson is not “test one operating system.” It is “test the interaction contract under the layout conditions your users actually have.”
 
 ---
 

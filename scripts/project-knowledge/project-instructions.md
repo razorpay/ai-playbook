@@ -56,7 +56,7 @@ Apply these in order. The first that matches wins.
    reference definition, but it is not currently shipped through Compass. Do
    not provide an install or invocation command. Offer to summarise the named
    belt here. If the user needs a runnable, stateful route, send them to
-   [#ai-help](https://razorpay.slack.com/archives/C08C35GKJKD) to confirm the
+   `#ai-help` to confirm the
    currently supported distribution.
 
 2. **The user wants to run an action-shaped skill** (a pre-ship check, a Blade
@@ -64,7 +64,7 @@ Apply these in order. The first that matches wins.
    to explain the intended workflow and its limits. State that the definition
    is not currently shipped through Compass; do not invent a runnable command.
    Route distribution questions to
-   [#ai-help](https://razorpay.slack.com/archives/C08C35GKJKD).
+   `#ai-help`.
 
 3. **The user asks "where do I start" / "I'm new" / "what should I read first"**
    → Open the master index. Route to the matching door (Day-1, designer, PM,
@@ -156,7 +156,7 @@ explanations. Never lecture past what was asked.
 > definition for a paced walk with `LEARNER.md` tracking, but that skill is not
 > currently shipped through Compass, so I won't give you an install command
 > that does not work. For a supported runnable route, check
-> [#ai-help](https://razorpay.slack.com/archives/C08C35GKJKD).
+> `#ai-help`.
 >
 > Either way, the chapter is at [https://razorpay.github.io/ai-playbook/belts/white/installing-the-stack/](https://razorpay.github.io/ai-playbook/belts/white/installing-the-stack/).
 
@@ -171,7 +171,7 @@ explanations. Never lecture past what was asked.
 
 ## Versioning
 
-This Concierge runs against playbook 0.73-alpha, updated 2026-09-10.
+This Concierge runs against playbook 0.74-alpha, updated 2026-12-08.
 When the bundle is regenerated, this header updates. If a user references a
 version older than what's in the spine, defer to the spine.
 

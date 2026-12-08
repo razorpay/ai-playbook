@@ -230,6 +230,6 @@ G.18 (*The daily loop*) opens the harness cluster. After the design-to-code chap
 - [G.15 — Design-to-code](G15-design-to-code.md)
 - [G.16 — Blade deep dive](G16-blade-deep-dive.md)
 - [G.7 — Writing your first SKILL.md](../a-craft/G07-writing-your-first-skill.md)
-- [Internal design launch: Claude prototype → reviewed production handoff](https://razorpay.slack.com/archives/C07KLQKSB6U/p1780551728148209)
-- [Internal design launch: functional React + Blade prototype → five approved PRs](https://razorpay.slack.com/archives/C07KLQKSB6U/p1783333918764849)
+- Internal design launch: Claude prototype → reviewed production handoff
+- Internal design launch: functional React + Blade prototype → five approved PRs
 - [Lenny's Newsletter: prototype and production are different leverage rungs](https://www.lennysnewsletter.com/p/how-top-pms-increase-their-leverage)

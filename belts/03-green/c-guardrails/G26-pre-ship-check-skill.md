@@ -32,7 +32,7 @@ The skill is described at the contract level (matches G.13 / G.17 treatment): wh
 - For a repeated edit across many files, extend Layer 6 with set-level proof: intended scope, explicit exclusions, zero forbidden forms remaining, and collision scans.
 - The skill never auto-fixes. It surfaces; you decide. The boss fight requires a clean pass at PR time.
 
-> **Reference definition, not an install receipt.** The workflow definition lives at [`skills/pre-ship-check/`](../../../skills/pre-ship-check/), but that directory does not prove the skill is loaded in your current Claude Code distribution. Check `/skills` and `/help` before invoking it. If it is unavailable, apply the same six-layer checklist manually; ask [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) which runnable distribution is currently supported. The chapter describes the policy; the reference definition packages it.
+> **Reference definition, not an install receipt.** The workflow definition lives at [`skills/pre-ship-check/`](../../../skills/pre-ship-check/), but that directory does not prove the skill is loaded in your current Claude Code distribution. Check `/skills` and `/help` before invoking it. If it is unavailable, apply the same six-layer checklist manually; ask `#ai-help` which runnable distribution is currently supported. The chapter describes the policy; the reference definition packages it.
 
 ---
 

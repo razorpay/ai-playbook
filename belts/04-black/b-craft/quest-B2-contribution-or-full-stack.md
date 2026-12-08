@@ -80,7 +80,7 @@ Common candidates:
 
 ## Option (b) — Full-stack feature
 
-[Razorpay's first announced Full Stack Builder production launch](https://razorpay.slack.com/archives/C2NVBTWF6/p1788507012028539?thread_ts=1788507012.028539) crossed product, service, and infrastructure surfaces, then paired staged exposure with merchant-visible outcomes. The lesson is not “more commits wins.” It is that cross-layer ownership continues until the coordinated change reaches users and the team checks what happened.
+Razorpay's first announced Full Stack Builder production launch crossed product, service, and infrastructure surfaces, then paired staged exposure with merchant-visible outcomes. The lesson is not “more commits wins.” It is that cross-layer ownership continues until the coordinated change reaches users and the team checks what happened.
 
 ### When this is the right option
 

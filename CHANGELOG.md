@@ -6,6 +6,20 @@ The Master Index used to carry this changelog inline. As of v0.23 it lives here 
 
 ---
 
+## v0.74 — public content rule enforced (2026-12-08)
+
+The repo and hub are public, but the corpus carried named role-holders with Slack handles, 278 Slack archive links that exposed workspace channel IDs, and links to internal Google Docs. That broke the playbook's own "no personal names" rule and was flagged as an internal-information exposure (Strix ISS-3933180).
+
+**What changed.**
+
+- **Roles, not people.** §0.6, the H.7 escalation card, Appendix F's owner column, Appendix D, and the v0.23 entry below now use role names only. Current holders live in the program tracker; `#ai-help` routes readers to them.
+- **Channels by handle, not ID.** Every `slack.com/archives/…` link is now plain `#channel` text, including the generator templates for the homepage, 404 page, and Concierge bundle.
+- **Internal docs named, not linked.** The Claude Max SOP and Analytics Knowledge Hub guide are named with "ask in `#ai-help` for the link".
+- **The rule is enforced.** `hub/scripts/check-public-content.mjs` runs before every hub build and fails on Slack channel IDs, Google Docs or Drive links, and personal Slack handles. CONTRIBUTING.md now states the rule this way: channel handles are fine; names, channel IDs, and internal doc links are not.
+- **Version markers bumped.** README, INDEX, manifest, and generated Concierge material now report v0.74 / 2026-12-08.
+
+---
+
 ## v0.73 — provisioned routes in White Belt setup (2026-09-10)
 
 W.5 still told every new builder to run the LiteLLM setup and prove a gateway-specific check, although support now provisions some builders on separate Claude Team or Claude Max routes. Applying the LiteLLM settings to those routes can undo the migration support assigned.
@@ -269,7 +283,7 @@ The H.2 Terminal and H.3 Git printable cards still told stuck learners to ask in
 
 **What changed.**
 
-- **Reference-card escalation routes named.** H.2 now routes unclear terminal errors and accidental `rm` recovery to [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD); H.3 routes uncertain merge-conflict recovery there too.
+- **Reference-card escalation routes named.** H.2 now routes unclear terminal errors and accidental `rm` recovery to `#ai-help`; H.3 routes uncertain merge-conflict recovery there too.
 - **Version markers bumped.** README and INDEX now report v0.48 / 2026-07-11 for this support-route alignment.
 
 ## v0.47 — context-window exhaustion FAQ (2026-07-09)
@@ -496,7 +510,7 @@ Reader-facing TOC rows and generated course metadata still carried older labels 
 
 `#claude-onboarding-support` was archived on 2026-05-16 with instructions to log further support in `#ai-help`. The playbook still routed Day-1 setup, access, quota, gateway, and stale-row reports to the archived channel. This pass updates active reader-facing escalation paths to `#ai-help` while leaving historical changelog references intact.
 
-- **Support-channel references updated.** White Belt setup/auth/gateway chapters, the Day-1 quick reference, Appendix D/F, Prologue support references, setup-verify fixes, and generated hub fallback copy now point to [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+- **Support-channel references updated.** White Belt setup/auth/gateway chapters, the Day-1 quick reference, Appendix D/F, Prologue support references, setup-verify fixes, and generated hub fallback copy now point to `#ai-help`.
 - **Appendix F directory corrected.** The setup/access row now names `#ai-help` as the active successor to archived `#claude-onboarding-support`, removes the duplicate general `#ai-help` row, and records the archive handoff evidence.
 - **Version markers bumped.** README and INDEX now report v0.26 / 2026-06-16 for this channel-rollover pass.
 
@@ -547,7 +561,7 @@ A targeted UX pass after a brutal fresh-eyes review surfaced three load-bearing 
 - **W.5 — Installing the stack** rewritten with the canonical two-step install (MyAccess + the `curl -fsSL https://get-claude.dev.razorpay.in/setup.sh | bash` script), the `~/.claude/settings.json` shape, the five-step verification, and the seven common failure modes drawn from `#claude-onboarding-support` thread analysis.
 - **Quest W-0 — Turn GREEN** rewritten as a literal five-step verification sequence with the actual commands and per-step GREEN/YELLOW/RED conditions cross-referenced to W.5 failure modes.
 - **Appendix F — Slack Channels** rewritten as a live directory with twenty-plus named channels organised by purpose (setup, AI community, design, platform/devex, wider product context, exploration). Each row has handle, purpose, owner, first-response expectation, dated.
-- **§0.6 — Meet the people** rewritten with named role-holders dated 2026-05-13 — Bhanu Prakash as program lead, Kaushik Bhat as engineering co-lead, Prafulla as setup-script owner, RKV as quota escalation, Saurabh Soni as design transformation lead, Aravinth P K + Vaibhav Dhir as Compass plugin co-owners, Saurabh + Varun Achar as Blade leads, plus a new "playbook author / curator" role. Roles stay durable; named holders are refreshed quarterly.
+- **§0.6 — Meet the people** rewritten with named role-holders dated 2026-05-13 (names since replaced with role language; holders live in the program tracker), plus a new "playbook author / curator" role. Roles stay durable.
 - **Appendix H.7 — Day-1 quick reference** is a new printable card that consolidates the install commands, the top channels, the people to DM, the common failure modes, and the pinned URLs onto a single page. Back-linked from W.5, Quest W-0, and Appendix F.
 - **Homepage** rewritten with one primary CTA ("Start the journey" → Prologue welcome) and one secondary text link ("Just want the TOC" → Master Index). Added a "Day 1 — three steps in this order" callout above the belt ladder pointing at self-assessment, Tech 101 chapter 1, and W.5.
 - **404 page** is now a custom Starlight splash with three suggested entry-points (Tech 101 ch.1, Foundation, Master Index), the search bar, and a one-line apology.

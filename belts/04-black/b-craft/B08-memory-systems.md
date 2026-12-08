@@ -303,10 +303,10 @@ B.9 (*Prompt evals*) covers the discipline that turns "the agent feels right" in
 - [G.2 — Why context windows fill](../../03-green/a-craft/G02-context-windows.md)
 - [G.5 — CLAUDE.local.md](../../03-green/a-craft/G05-claude-local-md.md)
 - [`skills/playbook-course/state-schema.md`](../../../skills/playbook-course/state-schema.md) — the canonical Layer-3 state-file pattern
-- [Product Function — Hermes enablement announcement](https://razorpay.slack.com/archives/C3GF5LWJK/p1782734977980559) — internal walkthrough of use cases, provisioning, configuration, and troubleshooting
-- [AI SDLC pilot — role-specific Hermes profiles](https://razorpay.slack.com/archives/C0B2LQ1V1SQ/p1779710778779049) — PM, analyst, builder, and assistant profiles with separate persistent knowledge boundaries
-- [AI Bulletin — cross-border command centre](https://razorpay.slack.com/archives/C08NRSW1BUZ/p1781866421807989) — a shipped operational workflow using Hermes, Claude Code, daily reporting, and a feedback loop
-- [Product Bulletin — AML assistant correction loop](https://razorpay.slack.com/archives/C2NVBTWF6/p1789123959324149) — production evidence for turning quality-checked replies into reusable knowledge
+- Product Function — Hermes enablement announcement — internal walkthrough of use cases, provisioning, configuration, and troubleshooting
+- AI SDLC pilot — role-specific Hermes profiles — PM, analyst, builder, and assistant profiles with separate persistent knowledge boundaries
+- AI Bulletin — cross-border command centre — a shipped operational workflow using Hermes, Claude Code, daily reporting, and a feedback loop
+- Product Bulletin — AML assistant correction loop — production evidence for turning quality-checked replies into reusable knowledge
 - [`claude-plugins` #1340](https://github.com/razorpay/claude-plugins/pull/1340) and [#1322](https://github.com/razorpay/claude-plugins/pull/1322) — design proposals for narrowing automatic learning writes and preserving explicit correction paths
 - [Hermes Agent documentation](https://hermes-agent.nousresearch.com/docs/) — public reference for memory, skills, messaging, and scheduled automations
 - [Anthropic on auto-memory](https://docs.claude.com/) — public reference

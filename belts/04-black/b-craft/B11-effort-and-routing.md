@@ -262,8 +262,8 @@ You have finished Black Belt Part B. Quest B-2 (*Component contribution or full-
 
 - [Anthropic on effort settings](https://platform.claude.com/docs/en/build-with-claude/effort) — current parameter semantics and supported levels
 - [Yin & Feng — *Do AI Agents Know When a Task Is Simple?*](https://arxiv.org/abs/2607.13034v1) — Estimate → Execute → Expand and minimum-sufficient execution
-- [`#ai-help` task-shaped model-routing example (2026-07-15)](https://razorpay.slack.com/archives/C08C35GKJKD/p1784102296404509) — internal fast-lookup, planning, and implementation routes
-- [`#ai-coding-infra` auto-router announcement (2026-08-18)](https://razorpay.slack.com/archives/C0AK3F680GL/p1787050101280929) — current opt-in route and test path
+- `#ai-help` task-shaped model-routing example (2026-07-15) — internal fast-lookup, planning, and implementation routes
+- `#ai-coding-infra` auto-router announcement (2026-08-18) — current opt-in route and test path
 - [LiteLLM auto-routing](https://docs.litellm.ai/docs/proxy/auto_routing) — classifier, route-cause, session-affinity, and adaptive-pool controls
 - [Ramp — online learning for cost-efficient LLM routing](https://builders.ramp.com/post/thompson-sampling-model-routing) — task-outcome-driven routing rather than a permanent model decree
 - [LiteLLM docs](https://docs.litellm.ai/) — the public routing proxy

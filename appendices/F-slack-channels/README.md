@@ -19,7 +19,7 @@ updated: "2026-09-12"
 
 # Appendix F: Slack Channels & Rules of Engagement
 
-> **This is the live directory.** Channel handles, purposes, and owners as of the date in the frontmatter. The directory is reviewed quarterly and on-demand when channels split or merge. If a row looks stale, ping [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) and it gets fixed in the next revision.
+> **This is the live directory.** Channel handles, purposes, and owners as of the date in the frontmatter. The directory is reviewed quarterly and on-demand when channels split or merge. If a row looks stale, ping `#ai-help` and it gets fixed in the next revision.
 
 ## What this appendix is
 
@@ -31,13 +31,13 @@ The directory of Slack channels the playbook references, paired with the etiquet
 
 The first channels every builder needs.
 
-The former [`#claude-onboarding-support`](https://razorpay.slack.com/archives/C0ANCMTCJA2/p1778934850982109) channel was archived on 2026-05-16 with instructions to log further support in `#ai-help`; the rows below use the active handle.
+The former `#claude-onboarding-support` channel was archived on 2026-05-16 with instructions to log further support in `#ai-help`; the rows below use the active handle.
 
 | Handle | Purpose | Owner / first responders | First-response expectation |
 |---|---|---|---|
-| [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) | MyAccess access requests, install/setup help, LiteLLM gateway issues, manager-OOO approval bypass, troubleshooting `claude` errors, and general AI help. **The active successor to archived `#claude-onboarding-support` for White Belt builders.** | AI help responders; access escalations to `@techit` subteam | < 1 day business |
-| [`#engineering-all`](https://razorpay.slack.com/archives/C06GNML2QJF) | Org-wide engineering announcements. Home of the [canonical Claude rollout thread](https://razorpay.slack.com/archives/C06GNML2QJF/p1774334791951129). Don't post setup questions here — route to `#ai-help` instead. | Engineering leadership | Announcements, not Q&A |
-| [`#devstack-onboarding-support`](https://razorpay.slack.com/archives/C08T27QH5L4) | Razorpay devstack onboarding — local environment, repo bootstrap, devstack shrc. Adjacent to Claude setup; sometimes the right place when the error is environment-level rather than Claude-level. | Devstack team | < 4 hours business |
+| `#ai-help` | MyAccess access requests, install/setup help, LiteLLM gateway issues, manager-OOO approval bypass, troubleshooting `claude` errors, and general AI help. **The active successor to archived `#claude-onboarding-support` for White Belt builders.** | AI help responders; access escalations to `@techit` subteam | < 1 day business |
+| `#engineering-all` | Org-wide engineering announcements. Home of the canonical Claude rollout thread. Don't post setup questions here — route to `#ai-help` instead. | Engineering leadership | Announcements, not Q&A |
+| `#devstack-onboarding-support` | Razorpay devstack onboarding — local environment, repo bootstrap, devstack shrc. Adjacent to Claude setup; sometimes the right place when the error is environment-level rather than Claude-level. | Devstack team | < 4 hours business |
 
 ### AI community, show-and-tell, skills
 
@@ -45,15 +45,15 @@ Where builders gather to swap patterns, share wins, and showcase what they've bu
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#ai-bulletin`](https://razorpay.slack.com/archives/C08NRSW1BUZ) | Magical AI stories — share what you're doing with AI; learn from each other. The org-wide signal channel for AI wins. Use threads for follow-up questions. | Khilan Haria | Async |
-| [`#ai-code-champions`](https://razorpay.slack.com/archives/C08BU395ZEJ) | Hacks, ideas, and best practices for getting the most out of AI coding tools. The peer-to-peer craft room for builders shipping with AI daily. | Yash Doshi | Async |
-| [`#ai-coding-infra`](https://razorpay.slack.com/archives/C0AK3F680GL) | AI coding infrastructure — model access and routing, usage and cost, and shared AI coding tooling. | Kaushik Bhat | Async |
-| [`#ai-pmm`](https://razorpay.slack.com/archives/C09L2VBR2UD) | AI for PMM and marketing — campaign workflows, content generation, audience analysis. The PM-Marketing-adjacent home. | Vaidehee Prayaag Joshi | Async |
-| [`#product-ai-labs`](https://razorpay.slack.com/archives/C0A7B848RS7) | Product AI Labs pilot — Claude Code + Compass first cohort. Show-and-tell and knowledge sharing for the product team. | Product Spec Reviewer; Aravinth P K for PM-side coordination | Async |
-| [`#pod-velocity-and-ai-working-group`](https://razorpay.slack.com/archives/C084MV74HFS) | The cross-pod working group on velocity + AI. Coordination, decisions, working-group artefacts (tracker in pinned). | Nirvisha Mankad | Per-cadence |
-| [`#rzp-claude-skills`](https://razorpay.slack.com/archives/C0ABFFW6XNW) | Razorpay Claude Skills — share skills you've built, find skills you can reuse. The discovery surface for the Skills Library. | Shobhit Jain | Async |
-| [`#devex-skills`](https://razorpay.slack.com/archives/C0A8QFH9KEF) | Experiments toward Software AGI with Agent Skills. Showcase ideas and experiments — scan `/agent-skills` and `/claude-plugins` repos before building, in case it already exists. | Vikas Naidu | Async |
-| [`#cowork-help`](https://razorpay.slack.com/archives/C0B0G3NGLP6) | Cowork desktop app — setup, plugin install, connector pairing, troubleshooting. Adjacent to but distinct from Claude Code. | Anurag Rastogi | < 1 day business |
+| `#ai-bulletin` | Magical AI stories — share what you're doing with AI; learn from each other. The org-wide signal channel for AI wins. Use threads for follow-up questions. | Program sponsor | Async |
+| `#ai-code-champions` | Hacks, ideas, and best practices for getting the most out of AI coding tools. The peer-to-peer craft room for builders shipping with AI daily. | Yash Doshi | Async |
+| `#ai-coding-infra` | AI coding infrastructure — model access and routing, usage and cost, and shared AI coding tooling. | Engineering co-lead | Async |
+| `#ai-pmm` | AI for PMM and marketing — campaign workflows, content generation, audience analysis. The PM-Marketing-adjacent home. | Vaidehee Prayaag Joshi | Async |
+| `#product-ai-labs` | Product AI Labs pilot — Claude Code + Compass first cohort. Show-and-tell and knowledge sharing for the product team. | Product Spec Reviewer; the PM-side Compass co-owner for coordination | Async |
+| `#pod-velocity-and-ai-working-group` | The cross-pod working group on velocity + AI. Coordination, decisions, working-group artefacts (tracker in pinned). | Nirvisha Mankad | Per-cadence |
+| `#rzp-claude-skills` | Razorpay Claude Skills — share skills you've built, find skills you can reuse. The discovery surface for the Skills Library. | Shobhit Jain | Async |
+| `#devex-skills` | Experiments toward Software AGI with Agent Skills. Showcase ideas and experiments — scan `/agent-skills` and `/claude-plugins` repos before building, in case it already exists. | Vikas Naidu | Async |
+| `#cowork-help` | Cowork desktop app — setup, plugin install, connector pairing, troubleshooting. Adjacent to but distinct from Claude Code. | Anurag Rastogi | < 1 day business |
 
 ### Design + design-track work
 
@@ -61,11 +61,11 @@ For builders on the design lane (designers, design engineers, anyone doing Figma
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#design-system`](https://razorpay.slack.com/archives/CMQ3RBHEU) | Blade — the canonical design-system channel. Component questions, contribution patterns, the "Everything related to Blade!" channel. | Saurabh Soni and the design-system leads | < 1 day business |
-| [`#experience_fe_core`](https://razorpay.slack.com/archives/C01H13RTF8V) | Frontend Universe + Blade support. Raise a support ticket from the channel bookmarks for routed help. | Varun Achar and the frontend-core team | Per-ticket SLA |
-| [`#blade-consumer`](https://razorpay.slack.com/archives/C098PQT5DK7) | Blade for consumer apps — narrower-scope Blade questions specific to consumer surfaces. | Ravikumar R | < 1 day business |
-| [`#ai-in-design`](https://razorpay.slack.com/archives/C08P2EU96EP) | AI in design practice — how designers are using AI tools in their day-to-day, prompts that work, gotchas. | Saurabh Soni | Async |
-| [`#ai-squad-design`](https://razorpay.slack.com/archives/C0980N2P6HL) | The AI design squad — the focused group driving AI design work. | Abhinav Krishna Aadiraju | Async |
+| `#design-system` | Blade — the canonical design-system channel. Component questions, contribution patterns, the "Everything related to Blade!" channel. | The design-system leads | < 1 day business |
+| `#experience_fe_core` | Frontend Universe + Blade support. Raise a support ticket from the channel bookmarks for routed help. | The frontend-core team | Per-ticket SLA |
+| `#blade-consumer` | Blade for consumer apps — narrower-scope Blade questions specific to consumer surfaces. | Ravikumar R | < 1 day business |
+| `#ai-in-design` | AI in design practice — how designers are using AI tools in their day-to-day, prompts that work, gotchas. | Design transformation lead | Async |
+| `#ai-squad-design` | The AI design squad — the focused group driving AI design work. | Abhinav Krishna Aadiraju | Async |
 
 ### Platform, devex, tooling
 
@@ -73,11 +73,11 @@ For builders contributing back to platform layers — MCP servers, API design, t
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#developer-experience`](https://razorpay.slack.com/archives/C08DS8AE7T8) | Innovating on how Razorpay writes code, tests, and automates reviews. The home channel for devex-platform work that the playbook depends on. | Kaushik Bhat | < 1 day business |
-| [`#mcp-dev`](https://razorpay.slack.com/archives/C08PEUVAZ1B) | Razorpay's internal MCP server development. Links to [github.com/razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server). The home for building and consuming Razorpay-specific MCP connectors. | Shalky Sharma | < 1 day business |
-| [`#testing-slash`](https://razorpay.slack.com/archives/C09CG60KLMU) | Testing the `/slash` plugin patterns — slash-command development, regression checks, plugin POCs. | Arnav Gaur | Async |
-| [`#ai-pr-merge-requests`](https://razorpay.slack.com/archives/C0AT2TNFGM7) | Where AI-assisted PRs surface for visibility and review-routing. Use when you've shipped AI-generated work and want it found by reviewers tracking the pattern. | Vaibhav Dhir | Async |
-| [`#api_council`](https://razorpay.slack.com/archives/C0168DC4DCZ) | The API Council — submissions, reviews, design-guide questions. Referenced in [B.15 — API Council contributions](../../belts/04-black/c-org/B15-api-council-contributions.md). | Khilan Haria | Per-review cadence |
+| `#developer-experience` | Innovating on how Razorpay writes code, tests, and automates reviews. The home channel for devex-platform work that the playbook depends on. | Engineering co-lead | < 1 day business |
+| `#mcp-dev` | Razorpay's internal MCP server development. Links to [github.com/razorpay/razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server). The home for building and consuming Razorpay-specific MCP connectors. | Shalky Sharma | < 1 day business |
+| `#testing-slash` | Testing the `/slash` plugin patterns — slash-command development, regression checks, plugin POCs. | Arnav Gaur | Async |
+| `#ai-pr-merge-requests` | Where AI-assisted PRs surface for visibility and review-routing. Use when you've shipped AI-generated work and want it found by reviewers tracking the pattern. | Playbook author | Async |
+| `#api_council` | The API Council — submissions, reviews, design-guide questions. Referenced in [B.15 — API Council contributions](../../belts/04-black/c-org/B15-api-council-contributions.md). | API Council leads | Per-review cadence |
 
 ### Data and analytics
 
@@ -85,7 +85,7 @@ For PMs and analysts using Analytics Agent or validating certified metrics.
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#analytics-self-serve`](https://razorpay.slack.com/archives/C0A98PQTJH4) | Analytics Agent onboarding, certified-metric questions, redesign shadow comparisons, sign-off, and rollout escalations. Keep each domain's evidence in its existing thread when one is linked. | Analytics Self Serve team | Per-validation cadence |
+| `#analytics-self-serve` | Analytics Agent onboarding, certified-metric questions, redesign shadow comparisons, sign-off, and rollout escalations. Keep each domain's evidence in its existing thread when one is linked. | Analytics Self Serve team | Per-validation cadence |
 
 ### Wider product context
 
@@ -93,10 +93,10 @@ Channels every product person should be in even outside the playbook program. No
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#product-all`](https://razorpay.slack.com/archives/C0AGW79U34Z) | Org-wide PM channel — cross-pod product conversation, PM-of-the-week patterns, product-leadership signal. | Chirag Jain | Announcements + Q&A |
-| [`#product-function-announcements`](https://razorpay.slack.com/archives/C3GF5LWJK) | Product-function announcements and enablement — PM workshops, operating updates, and rollout asks. | Product-function announcement admins | Announcements only |
-| [`#prod-bulletin`](https://razorpay.slack.com/archives/C2NVBTWF6) | Customer-facing product announcements only. Screenshots and demo links required; no discussions. The signal channel for "what just shipped externally." | Shashank Mehta | Announcements only |
-| [`#product-design-bulletin`](https://razorpay.slack.com/archives/C07KLQKSB6U) | Product design bulletin — design launches, pattern updates, design-system shipped work. Follow [the guidelines](https://bit.ly/product-design-bulletin). | Saurabh Soni | Announcements only |
+| `#product-all` | Org-wide PM channel — cross-pod product conversation, PM-of-the-week patterns, product-leadership signal. | Chirag Jain | Announcements + Q&A |
+| `#product-function-announcements` | Product-function announcements and enablement — PM workshops, operating updates, and rollout asks. | Product-function announcement admins | Announcements only |
+| `#prod-bulletin` | Customer-facing product announcements only. Screenshots and demo links required; no discussions. The signal channel for "what just shipped externally." | Shashank Mehta | Announcements only |
+| `#product-design-bulletin` | Product design bulletin — design launches, pattern updates, design-system shipped work. Follow [the guidelines](https://bit.ly/product-design-bulletin). | Design transformation lead | Announcements only |
 
 ### Exploration
 
@@ -104,7 +104,7 @@ For builders evaluating tools outside the canonical stack.
 
 | Handle | Purpose | Owner | First-response expectation |
 |---|---|---|---|
-| [`#vibe-coding-tool-pocs`](https://razorpay.slack.com/archives/C094ZBKD6NM) | POCs with external tools — Superblocks, Replit, Loveable, etc. Goal: find a tool that works with Razorpay's design system, frontend, backend, and deployment stack. | Chaitanya Vikas Deorukhkar | Async |
+| `#vibe-coding-tool-pocs` | POCs with external tools — Superblocks, Replit, Loveable, etc. Goal: find a tool that works with Razorpay's design system, frontend, backend, and deployment stack. | Chaitanya Vikas Deorukhkar | Async |
 
 ### How to request a new channel
 
@@ -134,7 +134,7 @@ The program's primary channels stay useful when the etiquette is followed. Six r
 
 **5. When you solve a problem, contribute to Appendix D.** The fix that worked for you helps the next person only if it lands in [Appendix D — Known Issues + FAQ](../D-known-issues/README.md). The contribution flow is documented there. A fix that lives only in a Slack thread evaporates within months.
 
-**6. Tag the right channel; do not cross-post.** A question that fits [`#design-system`](https://razorpay.slack.com/archives/CMQ3RBHEU) goes in `#design-system`. Cross-posting (posting the same question in three channels) signals urgency to no one in particular and dilutes attention. If you genuinely do not know which channel is right, ask in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) and let it route.
+**6. Tag the right channel; do not cross-post.** A question that fits `#design-system` goes in `#design-system`. Cross-posting (posting the same question in three channels) signals urgency to no one in particular and dilutes attention. If you genuinely do not know which channel is right, ask in `#ai-help` and let it route.
 
 ## Escalation paths
 
@@ -142,19 +142,19 @@ Quick reference for "where does this question go?". Full role-and-forum mapping 
 
 | Symptom | First contact |
 |---|---|
-| Can't install Claude Code; `claude --version` not found; setup script erroring | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) |
-| Can't see Claude AI in MyAccess; manager OOO blocking approval | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with `@techit` tagged |
-| Have Claude access but no LiteLLM key, no enabled models, or `key can only access models=[...]` | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) — ask for LiteLLM gateway provisioning or model enablement; see [D.13](../D-known-issues/README.md#d13--litellm-account-or-model-access-is-not-enrolled-status-fixed) |
-| `403 PERMISSION_DENIED` referencing `aiplatform.googleapis.com`; stale Vertex env vars | [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) — see [W.5 failure mode #3](../../belts/01-white/W05-installing-the-stack.md) |
-| An enabled Opus route returns `exceeded budget`, or the total LiteLLM budget is exhausted | A named enabled route with `exceeded budget` has hit its model cap; check usage and use a lower-cost enabled route for routine work. Do not infer that Opus 4.6/4.7 retired or switch to 4.8 solely from that message. If the total budget is exhausted, wait for reset or post an approved business blocker in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with manager approval visible; see [D.5](../D-known-issues/README.md#d5--opus-46-or-47-reports-exceeded-budget-status-workaround) and [D.6](../D-known-issues/README.md#d6--hit-a-model-wise-or-litellm-usage-limit-status-workaround). |
-| Razorpay devstack / local environment broken | [`#devstack-onboarding-support`](https://razorpay.slack.com/archives/C08T27QH5L4) |
-| Cowork desktop app issue | [`#cowork-help`](https://razorpay.slack.com/archives/C0B0G3NGLP6) |
-| Blade component question; design-system compliance | [`#design-system`](https://razorpay.slack.com/archives/CMQ3RBHEU) or [`#experience_fe_core`](https://razorpay.slack.com/archives/C01H13RTF8V) ticket |
-| MCP connector failing or missing for a Razorpay service | [`#mcp-dev`](https://razorpay.slack.com/archives/C08PEUVAZ1B) |
-| Analytics Agent onboarding, certified-metric comparison, or redesign sign-off | [`#analytics-self-serve`](https://razorpay.slack.com/archives/C0A98PQTJH4) |
-| API design question; API council submission | [`#api_council`](https://razorpay.slack.com/archives/C0168DC4DCZ) |
+| Can't install Claude Code; `claude --version` not found; setup script erroring | `#ai-help` |
+| Can't see Claude AI in MyAccess; manager OOO blocking approval | `#ai-help` with `@techit` tagged |
+| Have Claude access but no LiteLLM key, no enabled models, or `key can only access models=[...]` | `#ai-help` — ask for LiteLLM gateway provisioning or model enablement; see [D.13](../D-known-issues/README.md#d13--litellm-account-or-model-access-is-not-enrolled-status-fixed) |
+| `403 PERMISSION_DENIED` referencing `aiplatform.googleapis.com`; stale Vertex env vars | `#ai-help` — see [W.5 failure mode #3](../../belts/01-white/W05-installing-the-stack.md) |
+| An enabled Opus route returns `exceeded budget`, or the total LiteLLM budget is exhausted | A named enabled route with `exceeded budget` has hit its model cap; check usage and use a lower-cost enabled route for routine work. Do not infer that Opus 4.6/4.7 retired or switch to 4.8 solely from that message. If the total budget is exhausted, wait for reset or post an approved business blocker in `#ai-help` with manager approval visible; see [D.5](../D-known-issues/README.md#d5--opus-46-or-47-reports-exceeded-budget-status-workaround) and [D.6](../D-known-issues/README.md#d6--hit-a-model-wise-or-litellm-usage-limit-status-workaround). |
+| Razorpay devstack / local environment broken | `#devstack-onboarding-support` |
+| Cowork desktop app issue | `#cowork-help` |
+| Blade component question; design-system compliance | `#design-system` or `#experience_fe_core` ticket |
+| MCP connector failing or missing for a Razorpay service | `#mcp-dev` |
+| Analytics Agent onboarding, certified-metric comparison, or redesign sign-off | `#analytics-self-serve` |
+| API design question; API council submission | `#api_council` |
 | Security concern; sensitive data in a prompt; redline-flagged review | Security review owner directly — see [Appendix E](../E-roles-and-forums/README.md) |
-| "Show me what you built"; share a skill | [`#product-ai-labs`](https://razorpay.slack.com/archives/C0A7B848RS7) or [`#rzp-claude-skills`](https://razorpay.slack.com/archives/C0ABFFW6XNW) |
+| "Show me what you built"; share a skill | `#product-ai-labs` or `#rzp-claude-skills` |
 
 ## Channel naming conventions
 
@@ -172,7 +172,7 @@ The actual prefix conventions are owned by the program's communication team and 
 Channels change. Handles rename, ownership rotates, new initiatives spawn new rooms. The discipline that keeps this page useful:
 
 - **Quarterly review.** The full directory is re-walked once per quarter. Each row is checked: is the channel still active, is the owner still the owner, is the purpose still accurate. The frontmatter `updated` date is refreshed.
-- **On-demand patches.** When a channel splits, merges, archives, or rotates owner, anyone can open a one-line PR against this appendix. Ping [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) for the lazy path.
+- **On-demand patches.** When a channel splits, merges, archives, or rotates owner, anyone can open a one-line PR against this appendix. Ping `#ai-help` for the lazy path.
 - **No silent staleness.** If a row is wrong, it is the appendix's problem, not the reader's. Staleness is a bug; report it like any other.
 
 The durable pieces of this page — the etiquette, the escalation pattern, the request-a-channel flow — change once a year at most. The volatile pieces — handles, owners, first-response expectations — are the ones the discipline above is built to keep honest.
@@ -190,4 +190,4 @@ The durable pieces of this page — the etiquette, the escalation pattern, the r
 
 ---
 
-*Last reviewed: 2026-09-12. Revision cadence: quarterly, plus on-demand. If a row is stale, ping [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) and this page gets patched.*
+*Last reviewed: 2026-09-12. Revision cadence: quarterly, plus on-demand. If a row is stale, ping `#ai-help` and this page gets patched.*

@@ -67,10 +67,10 @@ No. Routing infrastructure is not the knowledge source. It helps manage model ca
 Work through this top to bottom:
 
 1. **Did support explicitly provision Claude Team and send the migration SOP?** Follow that SOP and use the specified Team workspace or subscription route. Do not assume an old Enterprise workspace, Team workspace, and LiteLLM key share access or history.
-2. **Did support direct you to Claude Max because Team seats are unavailable?** Follow the current [Claude Max purchase-and-reimbursement SOP](https://docs.google.com/document/d/144s8Hrrvxhya2A4pBkAakgY_SF5PjP3lt13BMemguyk/edit?tab=t.0#heading=h.dfwbdzdi52su). Treat Max as its own subscription route: do not splice its login into your Enterprise workspace or LiteLLM settings, and do not assume it changes a LiteLLM cap.
+2. **Did support direct you to Claude Max because Team seats are unavailable?** Follow the current Claude Max purchase-and-reimbursement SOP (ask in `#ai-help` for the link). Treat Max as its own subscription route: do not splice its login into your Enterprise workspace or LiteLLM settings, and do not assume it changes a LiteLLM cap.
 3. **No Team or Max direction?** Keep using your existing Enterprise workspace for approved hosted work and terminal Claude Code through the models enabled on your LiteLLM key. Neither Team nor Max is a prerequisite for the belt. If Desktop credits run out, do not request an extension: current support no longer extends them and routes further work to LiteLLM. Follow [W.5's canonical setup](../01-white/W05-installing-the-stack.md) if your terminal route is not ready.
 4. **Need org knowledge?** Choose an approved workspace or connector that can see that context. A model route alone cannot search Slack, docs, or design files.
-5. **The route changed or fails?** Preserve the exact error, selected model, and surface, remove secrets, then post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD). Do not request another plan as a generic quota bypass.
+5. **The route changed or fails?** Preserve the exact error, selected model, and surface, remove secrets, then post in `#ai-help`. Do not request another plan as a generic quota bypass.
 
 The decision is deliberately boring: use the access path assigned to you, then choose the working surface for the task. Boring is good when the alternative is debugging three auth systems at once.
 

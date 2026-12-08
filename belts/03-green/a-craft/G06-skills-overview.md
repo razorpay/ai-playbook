@@ -134,7 +134,7 @@ Do this in a fresh session so old task history does not distort the result.
    ```
 
 3. Mark personal skills you no longer use and descriptions that are longer than the trigger needs. A description should say **what the skill does and when to use it**; policy detail belongs in the body.
-4. Remove an unused personal skill through the same documented path that installed it, or tighten a description you own. Do not delete team-managed or globally provisioned files. Report those to [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with the redacted `/context` breakdown and the noisy skill names.
+4. Remove an unused personal skill through the same documented path that installed it, or tighten a description you own. Do not delete team-managed or globally provisioned files. Report those to `#ai-help` with the redacted `/context` breakdown and the noisy skill names.
 5. Start another fresh session, run `/context` again, and record the before/after system-prompt share.
 
 This is a catalogue audit, not a token-saving competition. If the total is high but you cannot attribute it to skills, stop guessing and route the evidence; MCP tools, plugins, and other system instructions also consume startup context.

@@ -283,4 +283,4 @@ B.11 (*Effort settings, model routing, fall-backs*) is the per-call tuning layer
 - [B.5 — Multi-agent orchestration](../a-platform/B05-multi-agent-orchestration.md) — the multipliers this dashboard surfaces
 - [LiteLLM virtual keys](https://docs.litellm.ai/docs/proxy/virtual_keys) — public reference for proxy budgets, request/token rate limits, and parallel-request limits
 - [Langfuse Sessions](https://langfuse.com/docs/observability/features/sessions) — grouping related traces with one propagated session ID and evaluating the conversation as a unit
-- [Internal long-running-agent cost RCA](https://razorpay.slack.com/archives/C0AGH2H7ZJ5/p1784797678792069) — why complete accounting, bounded runs, scoped tools, and a kill switch belong in one launch contract
+- Internal long-running-agent cost RCA — why complete accounting, bounded runs, scoped tools, and a kill switch belong in one launch contract

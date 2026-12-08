@@ -114,7 +114,7 @@ Then close the minimum operating contract: **user and outcome, trigger, channels
 
 If a box fails, the document is a question list wearing a spec costume. Close the gap or leave it visibly open; do not smooth it over with prose.
 
-This is a current internal workflow, not a theoretical template. A Forward Deployed Agent [used the same confirmed-versus-open gate before drafting a merchant agent proposal](https://razorpay.slack.com/archives/C0A94EJ38NP/p1786422995101429), and the merged Agent Builder lifecycle [starts with writing the spec before create, config, eval, review, and go-live](https://github.com/razorpay/merchant-skills/pull/232). The human still owns the business goal and every commitment. The assistant's job is to expose missing decisions before they become polished fiction.
+This is a current internal workflow, not a theoretical template. A Forward Deployed Agent used the same confirmed-versus-open gate before drafting a merchant agent proposal, and the merged Agent Builder lifecycle [starts with writing the spec before create, config, eval, review, and go-live](https://github.com/razorpay/merchant-skills/pull/232). The human still owns the business goal and every commitment. The assistant's job is to expose missing decisions before they become polished fiction.
 
 ---
 
@@ -223,7 +223,7 @@ Use Slash or another connected document agent, but check access before the long 
 
 If any box fails, do not share the migration as complete. Fix the gap or name the owner who must close it.
 
-This is a live internal pattern, not a hypothetical prompt: Slash has [published nine project documents while preserving their spec structure](https://razorpay.slack.com/archives/C0A94EJ38NP/p1781507279818589?thread_ts=1781506641.485349) and [migrated an existing AI Docs proposal while preserving 34 sources and passing section validation](https://razorpay.slack.com/archives/C09CG60KLMU/p1784887052481499?thread_ts=1784886439.284629).
+This is a live internal pattern, not a hypothetical prompt: Slash has published nine project documents while preserving their spec structure and migrated an existing AI Docs proposal while preserving 34 sources and passing section validation.
 
 ---
 

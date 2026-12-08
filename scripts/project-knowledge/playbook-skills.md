@@ -8,7 +8,7 @@ the Razorpay Compass plugin**. A Project chat cannot run them, write
 Use these definitions to explain what a workflow is designed to do. Do
 not give a Compass install command or claim that an invocation phrase
 will work. If a user needs a currently runnable internal equivalent,
-route them to [#ai-help](https://razorpay.slack.com/archives/C08C35GKJKD)
+route them to `#ai-help`
 to confirm the supported distribution. For reading questions, answer
 here and cite the live hub.
 

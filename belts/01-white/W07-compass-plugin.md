@@ -37,7 +37,7 @@ The seven directories under this playbook's [`skills/`](../../skills/) folder ar
 
 - Use `/help` inside Claude Code to discover commands available in the current session.
 - A command documented in a repository but absent from `/help` is not installed evidence.
-- Do not copy a skill folder or guess an old command name. Use the chapter's manual workflow or confirm the current supported distribution in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+- Do not copy a skill folder or guess an old command name. Use the chapter's manual workflow or confirm the current supported distribution in `#ai-help`.
 
 ---
 

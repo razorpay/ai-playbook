@@ -19,7 +19,7 @@ updated: "2026-08-25"
 
 # Appendix D: Known Issues + FAQ
 
-> **What this is.** A living ledger of problems builders have hit and the fixes that worked. Organised by stack layer so a reader who knows roughly where their problem lives can find the relevant entries quickly. Entries are promoted here from [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) threads and from per-belt chapter failure-mode sections; the chapters remain the canonical reference for each pattern.
+> **What this is.** A living ledger of problems builders have hit and the fixes that worked. Organised by stack layer so a reader who knows roughly where their problem lives can find the relevant entries quickly. Entries are promoted here from `#ai-help` threads and from per-belt chapter failure-mode sections; the chapters remain the canonical reference for each pattern.
 
 ## How to use this appendix
 
@@ -43,7 +43,7 @@ If you solved a problem and want to contribute:
 
 Problems with laptop setup, the setup script, the Zscaler cert, the LiteLLM gateway, or your shell environment.
 
-**Escalation path:** [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+**Escalation path:** `#ai-help`.
 
 ### D.1 — Manager OOO blocks MyAccess approval (status: fixed)
 
@@ -51,7 +51,7 @@ Problems with laptop setup, the setup script, the Zscaler cert, the LiteLLM gate
 
 **Diagnosis.** MyAccess routes to your reporting manager by default. With them out, nothing moves.
 
-**Fix.** Post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with `@techit` tagged and a one-line "manager OOO, requesting bypass." Admins bulk-approve in batches; expect about an hour business-time. After approval there is still a ~30–40 minute Azure AD sync window before Claude.ai shows your seat.
+**Fix.** Post in `#ai-help` with `@techit` tagged and a one-line "manager OOO, requesting bypass." Admins bulk-approve in batches; expect about an hour business-time. After approval there is still a ~30–40 minute Azure AD sync window before Claude.ai shows your seat.
 
 **References.** [W.5 failure mode #1](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes).
 
@@ -101,7 +101,7 @@ Re-run the setup script: `curl -fsSL https://get-claude.dev.razorpay.in/setup.sh
 
 **Fix.** Check the LiteLLM usage view, then move routine work to a lower-cost route that your key already enables, such as Sonnet, an approved GPT route, or an approved open-weight model. Do not change the Opus default to 4.8 solely because 4.6 or 4.7 reports a budget error; another frontier route can have its own cap. If the error says your total user budget is exhausted, follow D.6. If the route is absent from the enabled list or returns `key_model_access_denied`, follow D.13 instead. For an approved business blocker, post in `#ai-help` with the blocked work and manager approval visible.
 
-**References.** [W.5 failure mode #6](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), [D.6 — model-wise or total usage limit](#d6--hit-a-model-wise-or-litellm-usage-limit-status-workaround), [D.13 — model access](#d13--litellm-account-or-model-access-is-not-enrolled-status-fixed), [`#ai-help` current enabled-route and model-cap response 2026-07-17](https://razorpay.slack.com/archives/C08C35GKJKD/p1784260277679449).
+**References.** [W.5 failure mode #6](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), [D.6 — model-wise or total usage limit](#d6--hit-a-model-wise-or-litellm-usage-limit-status-workaround), [D.13 — model access](#d13--litellm-account-or-model-access-is-not-enrolled-status-fixed), `#ai-help` current enabled-route and model-cap response 2026-07-17.
 
 ### D.6 — Hit a model-wise or LiteLLM usage limit (status: workaround)
 
@@ -120,7 +120,7 @@ To check which limit you hit:
 
 Do not request Claude Team as a quota workaround: seats are limited, separately provisioned, and may be exhausted. For an approved business blocker, get your org leader's approval and work with IT on a quota extension; include the blocked work and approval in your support request.
 
-**References.** [W.5 failure mode #7](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), `#product-function-announcements` 2026-06-30 model-wise limits post, [`#ai-help` per-model cost question 2026-06-16](https://razorpay.slack.com/archives/C08C35GKJKD/p1781592011993679), [`#ai-help` per-model usage question 2026-07-03](https://razorpay.slack.com/archives/C08C35GKJKD/p1783072284101079), [`#ai-help` model-wise breakdown question 2026-07-20](https://razorpay.slack.com/archives/C08C35GKJKD/p1784530415017989), [`#ai-help` Usage-tab walkthrough 2026-07-20](https://razorpay.slack.com/archives/C08C35GKJKD/p1784539518840649), [`#ai-help` OSS total-cap clarification 2026-07-03](https://razorpay.slack.com/archives/C08C35GKJKD/p1783049884624819), [`#ai-help` open-weight cap clarification 2026-07-06](https://razorpay.slack.com/archives/C08C35GKJKD/p1783317615357959), [`#ai-help` misleading rate-limit wording thread 2026-07-07](https://razorpay.slack.com/archives/C08C35GKJKD/p1783410203787589), [`#ai-help` Team-seat exhaustion announcement 2026-07-17](https://razorpay.slack.com/archives/C08C35GKJKD/p1784282182420589), [`#ai-help` Team-seat and quota route 2026-08-25](https://razorpay.slack.com/archives/C08C35GKJKD/p1787643265190329).
+**References.** [W.5 failure mode #7](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), `#product-function-announcements` 2026-06-30 model-wise limits post, `#ai-help` per-model cost question 2026-06-16, `#ai-help` per-model usage question 2026-07-03, `#ai-help` model-wise breakdown question 2026-07-20, `#ai-help` Usage-tab walkthrough 2026-07-20, `#ai-help` OSS total-cap clarification 2026-07-03, `#ai-help` open-weight cap clarification 2026-07-06, `#ai-help` misleading rate-limit wording thread 2026-07-07, `#ai-help` Team-seat exhaustion announcement 2026-07-17, `#ai-help` Team-seat and quota route 2026-08-25.
 
 ### D.7 — Usage not visible in the LiteLLM dashboard (status: fixed)
 
@@ -166,7 +166,7 @@ Then `grep` your `~/.bashrc` and `~/.zshrc` for those same variables and remove 
 3. If Claude still fails with certificate or TLS wording, open Zscaler Client Connector, re-authenticate / reconnect it, then restart Claude Desktop or the terminal session.
 4. If it still fails, post in `#ai-help` with the exact failing command, the redacted error text, your OS, and whether you were on office or home network. Do not bypass certificate checks.
 
-**References.** [W.5](../../belts/01-white/W05-installing-the-stack.md), [`#ai-help` certificate thread 2026-07-03](https://razorpay.slack.com/archives/C08C35GKJKD/p1783058951691469), [`#ai-help` Claude Desktop/TLS thread 2026-07-03](https://razorpay.slack.com/archives/C08C35GKJKD/p1783058295417399).
+**References.** [W.5](../../belts/01-white/W05-installing-the-stack.md), `#ai-help` certificate thread 2026-07-03, `#ai-help` Claude Desktop/TLS thread 2026-07-03.
 
 ### D.10 — `claude native binary not installed` after install (status: fixed)
 
@@ -183,7 +183,7 @@ claude --version
 
 If the same error persists after the fresh terminal, post in `#ai-help` with the exact error output. Do not copy the `node node_modules/@anthropic-ai/claude-code/install.cjs` path from the error unless support confirms the install location; global and local installs use different paths.
 
-**References.** [W.5](../../belts/01-white/W05-installing-the-stack.md), [`#ai-help` thread 2026-06-26](https://razorpay.slack.com/archives/C08C35GKJKD/p1782383765447739?thread_ts=1782383765.447739), [`#ai-help` thread 2026-06-27](https://razorpay.slack.com/archives/C08C35GKJKD/p1782470258476069?thread_ts=1782469955.318459), [Tech IT routed thread](https://razorpay.slack.com/archives/CBZD5BMUZ/p1782283102410239?thread_ts=1782283102.410239).
+**References.** [W.5](../../belts/01-white/W05-installing-the-stack.md), `#ai-help` thread 2026-06-26, `#ai-help` thread 2026-06-27, Tech IT routed thread.
 
 ### D.11 — `Unknown skill: login` after running `claude /login` (status: fixed)
 
@@ -205,7 +205,7 @@ claude auth logout
 claude auth login
 ```
 
-**References.** [W.5 failure mode #9](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), [`#claude-onboarding-support` thread 2026-04-01](https://razorpay.slack.com/archives/C0ANCMTCJA2/p1775031813947089), [`#claude-onboarding-support` thread 2026-04-01](https://razorpay.slack.com/archives/C0ANCMTCJA2/p1775031973755329), [`#claude-onboarding-support` thread 2026-04-01](https://razorpay.slack.com/archives/C0ANCMTCJA2/p1775025117236129).
+**References.** [W.5 failure mode #9](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), `#claude-onboarding-support` thread 2026-04-01, `#claude-onboarding-support` thread 2026-04-01, `#claude-onboarding-support` thread 2026-04-01.
 
 ### D.12 — `thinking.signature` or missing `thinking` block errors on Bedrock (status: workaround)
 
@@ -215,7 +215,7 @@ claude auth login
 
 **Fix.** Start a fresh Claude Code session or VS Code window first. If the error repeats, turn extended thinking off with `/thinking off` or the equivalent setting, then retry the prompt. Also confirm the model name is a current Razorpay LiteLLM route (`claude-opus-4-8`, not a stale Opus label) and update Claude Code if the same window keeps sending malformed thinking blocks. If you still need help, post the redacted full error and whether you were using terminal Claude Code or the VS Code plugin in `#ai-help`.
 
-**References.** [`#ai-help` Opus 4.8 Bedrock signature thread 2026-07-01](https://razorpay.slack.com/archives/C08C35GKJKD/p1782906068266519), [`#ai-help` missing thinking block response 2026-07-07](https://razorpay.slack.com/archives/C08C35GKJKD/p1783403194671699), [`#ai-help` Sonnet signature response 2026-07-07](https://razorpay.slack.com/archives/C08C35GKJKD/p1783419646357009).
+**References.** `#ai-help` Opus 4.8 Bedrock signature thread 2026-07-01, `#ai-help` missing thinking block response 2026-07-07, `#ai-help` Sonnet signature response 2026-07-07.
 
 ### D.13 — LiteLLM account or model access is not enrolled (status: fixed)
 
@@ -227,13 +227,13 @@ claude auth login
 
 1. If the error lists enabled models, run `/model <exact-enabled-route>` inside Claude Code using one of those names. Do not keep retrying `/login`.
 2. If an approved route you need is absent, open `https://llm-gateway.razorpay.com/auth/`, click **Add Models**, enable it, wait two to three minutes for the gateway cache to refresh, then restart Claude Code.
-3. If the account/key is not enrolled or an approved route cannot be enabled, post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) asking for LiteLLM gateway provisioning or model enablement.
+3. If the account/key is not enrolled or an approved route cannot be enabled, post in `#ai-help` asking for LiteLLM gateway provisioning or model enablement.
 
 To check usage later, open `https://llm-gateway.razorpay.com/ui/?page=new_usage` and log in with your Razorpay email plus the LiteLLM key as the password.
 
 Do not solve this by hunting for a raw external OpenAI or Anthropic key. Standard Claude Code/OpenCode access should route through the Razorpay LiteLLM gateway; direct external API keys follow a separate CISO-approved request path only when a tool cannot use the internal gateway.
 
-**References.** [W.5 failure mode #5](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), [`#ai-help` LiteLLM key request 2026-07-08](https://razorpay.slack.com/archives/C08C35GKJKD/p1783506503286129), [`#ai-help` LiteLLM enrolment response 2026-07-09](https://razorpay.slack.com/archives/C08C35GKJKD/p1783579071236499), [`#ai-help` Add Models response 2026-07-09](https://razorpay.slack.com/archives/C08C35GKJKD/p1783576779048349), [`#ai-help` default-model report 2026-07-11](https://razorpay.slack.com/archives/C08C35GKJKD/p1783800597608559), [`#ai-help` repeated model-list failures and selection fix 2026-07-14](https://razorpay.slack.com/archives/C08C35GKJKD/p1784030394776029).
+**References.** [W.5 failure mode #5](../../belts/01-white/W05-installing-the-stack.md#common-failure-modes), `#ai-help` LiteLLM key request 2026-07-08, `#ai-help` LiteLLM enrolment response 2026-07-09, `#ai-help` Add Models response 2026-07-09, `#ai-help` default-model report 2026-07-11, `#ai-help` repeated model-list failures and selection fix 2026-07-14.
 
 ---
 
@@ -241,7 +241,7 @@ Do not solve this by hunting for a raw external OpenAI or Anthropic key. Standar
 
 Problems with installing, verifying, or running the program-pinned plugin bundle: hook failures, version drift, skill discovery issues.
 
-**Escalation path:** [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD). For plugin-development questions specifically, [`#testing-slash`](https://razorpay.slack.com/archives/C09CG60KLMU) or the Compass plugin co-owners (Aravinth P K, Vaibhav Dhir).
+**Escalation path:** `#ai-help`. For plugin-development questions specifically, `#testing-slash` or the Compass plugin co-owners.
 
 *Entries seed from cohort experience. If you have hit and solved one, contribute it using the format below.*
 
@@ -251,7 +251,7 @@ Problems with installing, verifying, or running the program-pinned plugin bundle
 
 Problems with the Figma MCP, Blade compliance checks, the design preview platform, frontend tooling.
 
-**Escalation path:** [`#design-system`](https://razorpay.slack.com/archives/CMQ3RBHEU) for Blade questions, [`#experience_fe_core`](https://razorpay.slack.com/archives/C01H13RTF8V) for FE tooling.
+**Escalation path:** `#design-system` for Blade questions, `#experience_fe_core` for FE tooling.
 
 *Entries seed from cohort experience.*
 
@@ -261,7 +261,7 @@ Problems with the Figma MCP, Blade compliance checks, the design preview platfor
 
 Problems with skill invocation, MCP server timeouts, agent loops, subagent handoff, custom agents built on the SDK.
 
-**Escalation path:** [`#rzp-claude-skills`](https://razorpay.slack.com/archives/C0ABFFW6XNW) for skill-discovery issues, [`#mcp-dev`](https://razorpay.slack.com/archives/C08PEUVAZ1B) for MCP server issues, [`#ai-code-champions`](https://razorpay.slack.com/archives/C08BU395ZEJ) for craft questions.
+**Escalation path:** `#rzp-claude-skills` for skill-discovery issues, `#mcp-dev` for MCP server issues, `#ai-code-champions` for craft questions.
 
 ### D.14 — `Prompt is too long` or context fills at session start (status: workaround)
 
@@ -277,7 +277,7 @@ Problems with skill invocation, MCP server timeouts, agent loops, subagent hando
 4. If `/mcp` shows zero usage but the window still jumps, inspect your `~/.claude/settings.json` for enabled plugins, `mcpServers`, custom hooks, status-line commands, or auto-included prompts that may inject schemas at startup.
 5. If a clean session with a minimal prompt still fails, run Claude Code with `--debug`, redact secrets from the initial prompt/system blocks, and post the exact error plus the redacted startup-context excerpt in `#ai-help`.
 
-**References.** [G.2 context-window mental model](../../belts/03-green/a-craft/G02-context-windows.md), [`#ai-help` prompt-too-long thread 2026-06-11](https://razorpay.slack.com/archives/C08C35GKJKD/p1781142551149419), [`#ai-help` context-limit thread 2026-07-02](https://razorpay.slack.com/archives/C08C35GKJKD/p1783016485230679), [`#ai-help` startup-context thread 2026-07-07](https://razorpay.slack.com/archives/C08C35GKJKD/p1783429353309609), [`#ai-help` prompt-too-long thread 2026-07-09](https://razorpay.slack.com/archives/C08C35GKJKD/p1783585337029519).
+**References.** [G.2 context-window mental model](../../belts/03-green/a-craft/G02-context-windows.md), `#ai-help` prompt-too-long thread 2026-06-11, `#ai-help` context-limit thread 2026-07-02, `#ai-help` startup-context thread 2026-07-07, `#ai-help` prompt-too-long thread 2026-07-09.
 
 ### D.15 — Codex trial capacity or workspace usage is exhausted (status: workaround)
 
@@ -290,9 +290,9 @@ Problems with skill invocation, MCP server timeouts, agent loops, subagent hando
 1. Stop retrying Codex and keep the exact error text plus a short note on the unfinished task.
 2. If you have already received Claude Team access, follow the [migration SOP](https://aidocs.razorpay.com/app/d/doc_4xaelfvzhp2aih33) linked by support and continue there.
 3. Otherwise, move the task to Claude or an enabled GPT route through LiteLLM, provided the relevant LiteLLM budget still has capacity. Run the normal Compass checks before shipping code.
-4. If neither route is available or the work remains blocked, post in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with the error and blocked task. Follow the latest support instruction rather than requesting a specific Codex credit amount; the seat-based plan is still in progress.
+4. If neither route is available or the work remains blocked, post in `#ai-help` with the error and blocked task. Follow the latest support instruction rather than requesting a specific Codex credit amount; the seat-based plan is still in progress.
 
-**References.** [Appendix A — Codex tool boundary](../A-tool-atlas/README.md#codex--non-claude-coding-tools), [`#ai-help` shared-credit response 2026-07-15](https://razorpay.slack.com/archives/C08C35GKJKD/p1784138113141539), [`#ai-help` repeated cap response 2026-07-16](https://razorpay.slack.com/archives/C08C35GKJKD/p1784188055043859), [`#ai-help` no-increase response 2026-07-16](https://razorpay.slack.com/archives/C08C35GKJKD/p1784199699971349), [`#ai-help` Codex trial-exhaustion transition 2026-07-21](https://razorpay.slack.com/archives/C08C35GKJKD/p1784639125179399).
+**References.** [Appendix A — Codex tool boundary](../A-tool-atlas/README.md#codex--non-claude-coding-tools), `#ai-help` shared-credit response 2026-07-15, `#ai-help` repeated cap response 2026-07-16, `#ai-help` no-increase response 2026-07-16, `#ai-help` Codex trial-exhaustion transition 2026-07-21.
 
 ### D.16 — Claude Team or Max still uses the LiteLLM route after migration (status: fixed)
 
@@ -306,11 +306,11 @@ Problems with skill invocation, MCP server timeouts, agent loops, subagent hando
 2. Close active Claude Code sessions. Follow the SOP to remove the legacy LiteLLM and Anthropic provider overrides it names from `~/.claude/settings.json`. Do not delete unrelated plugin, hook, or permission settings, and never paste the whole file into Slack.
 3. Restart Claude Code and complete the login route in the SOP.
 4. Verify a fresh session no longer reports the LiteLLM gateway before diagnosing the problem as a Team/Max model outage.
-5. If it still uses LiteLLM, post the redacted provider/error line, the surface you used, and confirmation that you completed the SOP in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD).
+5. If it still uses LiteLLM, post the redacted provider/error line, the surface you used, and confirmation that you completed the SOP in `#ai-help`.
 
 Do not use this fix to escape a LiteLLM quota. Team and Max are separately provisioned routes, not self-serve fallbacks.
 
-**References.** [Y.8 — choose your current route](../../belts/02-yellow/Y08-litellm-and-enterprise.md#choose-your-current-route), [`#ai-help` repeated fix 2026-07-09](https://razorpay.slack.com/archives/C08C35GKJKD/p1783585949420119), [`#ai-help` repeated fix and SOP 2026-08-19](https://razorpay.slack.com/archives/C08C35GKJKD/p1787157472458179), [`#ai-help` successful retry 2026-08-24](https://razorpay.slack.com/archives/C08C35GKJKD/p1787566520269499).
+**References.** [Y.8 — choose your current route](../../belts/02-yellow/Y08-litellm-and-enterprise.md#choose-your-current-route), `#ai-help` repeated fix 2026-07-09, `#ai-help` repeated fix and SOP 2026-08-19, `#ai-help` successful retry 2026-08-24.
 
 ---
 
@@ -320,7 +320,7 @@ Problems with internal infrastructure that the program depends on: CI, deploy, i
 
 **Note.** Most Layer 4 problems are out of scope for this appendix; they belong to the devstack team. Entries here cover the *interaction* between AI workflows and the devstack.
 
-**Escalation path:** [`#devstack-onboarding-support`](https://razorpay.slack.com/archives/C08T27QH5L4).
+**Escalation path:** `#devstack-onboarding-support`.
 
 *Entries seed from cohort experience.*
 

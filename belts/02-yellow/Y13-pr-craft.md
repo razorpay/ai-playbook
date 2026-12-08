@@ -322,8 +322,8 @@ You are **RED** if:
 
 **Further reading**
 
-- [Current Slash help and `--code-review` invocation](https://razorpay.slack.com/archives/C09CG60KLMU/p1786091867089779) — the supported command and current mode boundary
-- [Completed Slash review and verification receipt](https://razorpay.slack.com/archives/C09CG60KLMU/p1786102438016369) — an internal example that validates findings against code and reports the checks run
+- Current Slash help and `--code-review` invocation — the supported command and current mode boundary
+- Completed Slash review and verification receipt — an internal example that validates findings against code and reports the checks run
 - [GitHub Docs — About pull request reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) — review outcomes and repository review controls
 - [dbt `parse` command](https://docs.getdbt.com/reference/commands/parse) — official reference for a structural project-parse check
 - [dbt `build` command](https://docs.getdbt.com/reference/commands/build) — official reference for executing selected resources and tests

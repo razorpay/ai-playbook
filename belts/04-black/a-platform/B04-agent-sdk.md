@@ -144,7 +144,7 @@ The owning plugin is the source of truth for current command names and setup. Th
 
 A blank command bar asks a new user to invent both the agent's capabilities and a good prompt. A capability tour can fail in the opposite direction: it explains everything, then leaves the user to find the real control again. The first-use path should connect **recognition → realistic task → live input → verified result** with as little translation as possible.
 
-Two shipped Razorpay surfaces now show the pattern. [Ray's first-time introduction](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788776937451509) runs over the merchant's own Home, demonstrates asks grounded in that account, and ends in Ray's real command bar; the day-one read reported 30% more users asking, 34% more prompts per 1,000 Home views, and a 4× asking rate among people who completed the intro. [Slash's capability page](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788774789002559) maps capabilities to concrete outcomes and lets a newcomer prefill a realistic example, but does not submit it because the run is billable. These are reasons to test the behaviour, not a universal uplift promise: Ray's figures are an early observational read, and completion can reflect user intent as well as cause it.
+Two shipped Razorpay surfaces now show the pattern. Ray's first-time introduction runs over the merchant's own Home, demonstrates asks grounded in that account, and ends in Ray's real command bar; the day-one read reported 30% more users asking, 34% more prompts per 1,000 Home views, and a 4× asking rate among people who completed the intro. Slash's capability page maps capabilities to concrete outcomes and lets a newcomer prefill a realistic example, but does not submit it because the run is billable. These are reasons to test the behaviour, not a universal uplift promise: Ray's figures are an early observational read, and completion can reflect user intent as well as cause it.
 
 Use this workflow for an interactive product agent:
 
@@ -177,7 +177,7 @@ Stop if the starter task is a canned demo with no path to the user's real contex
 
 First-use design gets a person to one useful run. Repeat-use design decides whether they can invoke the agent without leaving their work, reconstructing the question, or losing their place.
 
-[Ray's contextual-entry design bulletin](https://razorpay.slack.com/archives/C07KLQKSB6U/p1789386551506709) shows the distinction. The shipped card and in-pipeline treatments use one shared kit designed at three levels across Transactions, Payment Links, and Settlements:
+Ray's contextual-entry design bulletin shows the distinction. The shipped card and in-pipeline treatments use one shared kit designed at three levels across Transactions, Payment Links, and Settlements:
 
 | Entry level | User signal | Useful handoff |
 |---|---|---|
@@ -217,7 +217,7 @@ Stop if the host page waits on generation, if the agent silently substitutes “
 
 ### Make tuning a product contract, not a bag of knobs
 
-Agent Studio can render install and settings controls from a builder-defined configuration schema. The platform owns consistent rendering and validation; the owning PM, designer, and builder still own **what each setting means** and whether the agent actually obeys it. This split is deliberate: the [Product Design launch](https://razorpay.slack.com/archives/C07KLQKSB6U/p1787518405395499) assigns product decisions to PMs, the configuration experience to designers, and the schema-to-runtime path to builders. The current dashboard implementation supplies [typed fields](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/services/agent-config-schema-types.ts), validation, and an [explicit unsupported-field state](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/__tests__/agent-config-field-states.test.tsx) rather than silently guessing.
+Agent Studio can render install and settings controls from a builder-defined configuration schema. The platform owns consistent rendering and validation; the owning PM, designer, and builder still own **what each setting means** and whether the agent actually obeys it. This split is deliberate: the Product Design launch assigns product decisions to PMs, the configuration experience to designers, and the schema-to-runtime path to builders. The current dashboard implementation supplies [typed fields](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/services/agent-config-schema-types.ts), validation, and an [explicit unsupported-field state](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/__tests__/agent-config-field-states.test.tsx) rather than silently guessing.
 
 Expose a setting only when it represents a real user decision: scope, time range, threshold, notification behaviour, or another choice that changes the promised outcome. Keep model IDs, prompt fragments, retry counts, and internal routing out of the merchant surface unless that user genuinely owns the operational trade-off. Configuration is not an admin-panel clearance sale.
 
@@ -256,7 +256,7 @@ Do not declare the configuration ready because the schema renders. Release it wh
 
 ### Bind knowledge to the merchant, not the conversation
 
-A shared agent can have one skill and many merchants, but it cannot have one unscoped pool of merchant knowledge. In August 2026, [Review Collector reached this boundary](https://razorpay.slack.com/archives/C0A94EJ38NP/p1787632755071319): one agent served 6+ merchants, its first merchant-specific knowledge base held 15 documents, and no per-merchant isolation existed before the next merchant joined. The platform owner put isolation next on the roadmap.
+A shared agent can have one skill and many merchants, but it cannot have one unscoped pool of merchant knowledge. In August 2026, Review Collector reached this boundary: one agent served 6+ merchants, its first merchant-specific knowledge base held 15 documents, and no per-merchant isolation existed before the next merchant joined. The platform owner put isolation next on the roadmap.
 
 This is an authorisation contract, not a prompt-writing problem. A merchant name in the prompt or vendor session metadata does not constrain a global search index. The trusted path is:
 
@@ -288,11 +288,11 @@ Then prove the boundary with synthetic marker documents. Do not use one merchant
 
 Run all three cases through every supported channel. A positive Merchant A answer proves relevance; the negative cases prove isolation. Release only when both are true.
 
-The target-surface gate is operational, not ceremonial. [A controlled FDE pilot was paused](https://razorpay.slack.com/archives/C0AR58A9Z8D/p1786281955675759) when the agent did not answer its product-channel smoke test because it had not been added to that channel.
+The target-surface gate is operational, not ceremonial. A controlled FDE pilot was paused when the agent did not answer its product-channel smoke test because it had not been added to that channel.
 
 Outbound agents need a recipient-level gate as well. A campaign-level switch or a vendor-local blocklist cannot prove that one person is still eligible for contact across shared workflows. Eligibility can also change after a job is queued, so check the canonical preference source immediately before every call or message. If the lookup is unavailable or ambiguous, do not contact the recipient.
 
-In August 2026, [a customer asked to stop payment-recovery and cart-abandonment calls](https://razorpay.slack.com/archives/C0A94EJ38NP/p1787135991070149?thread_ts=1787135646.036689). The incident review found no persistent cross-workflow opt-out store and no pre-dial per-number check. Prove the behavioural contract without waiting for a specific storage design:
+In August 2026, a customer asked to stop payment-recovery and cart-abandonment calls. The incident review found no persistent cross-workflow opt-out store and no pre-dial per-number check. Prove the behavioural contract without waiting for a specific storage design:
 
 ```markdown
 # Recipient-preference canary: <workflow and channel>
@@ -428,13 +428,13 @@ B.5 (*Multi-agent orchestration*) turns to the systems-design layer. When you ha
 
 - [Claude Agent SDK docs](https://docs.claude.com/) — Anthropic's public SDK reference
 - [Agent Studio builder command tree](https://github.com/razorpay/merchant-skills/pull/232) — merged internal lifecycle and owning command source
-- [Ray first-time introduction](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788776937451509) and [Slash capability-to-task page](https://razorpay.slack.com/archives/C07KLQKSB6U/p1788774789002559) — shipped first-use patterns with contextual starter tasks, live-input handoff, user control, and early activation evidence
-- [Ray contextual-entry design bulletin](https://razorpay.slack.com/archives/C07KLQKSB6U/p1789386551506709) — page-, metric-, and record-level entry points; inherited date range; return-state recovery; and the critical-path latency hold
-- [Agent Studio configuration-surface launch](https://razorpay.slack.com/archives/C07KLQKSB6U/p1787518405395499) — Product, Design, and builder ownership for tuning controls
+- Ray first-time introduction and Slash capability-to-task page — shipped first-use patterns with contextual starter tasks, live-input handoff, user control, and early activation evidence
+- Ray contextual-entry design bulletin — page-, metric-, and record-level entry points; inherited date range; return-state recovery; and the critical-path latency hold
+- Agent Studio configuration-surface launch — Product, Design, and builder ownership for tuning controls
 - [Dashboard configuration schema](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/services/agent-config-schema-types.ts) and [field-state tests](https://github.com/razorpay/dashboard/blob/master/apps/agent-marketplace/src/__tests__/agent-config-field-states.test.tsx) — current typed controls, validation, and unsupported-field handling
-- [Agent Studio merchant-knowledge isolation proposal](https://razorpay.slack.com/archives/C0A94EJ38NP/p1787632755071319) — the current shared-agent boundary and platform roadmap signal
+- Agent Studio merchant-knowledge isolation proposal — the current shared-agent boundary and platform roadmap signal
 - [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) and [IDOR prevention guidance](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html) — deny-by-default checks and resource lookups scoped to the authorised dataset
-- [Agent Studio Agno migration report](https://razorpay.slack.com/archives/C0AR58A9Z8D/p1783421811587019) — live and shadow migration evidence behind the paved-road decision
+- Agent Studio Agno migration report — live and shadow migration evidence behind the paved-road decision
 - [Nexus PR #501](https://github.com/razorpay/nexus/pull/501) — live-route incident, direct-routing repair, and structural invariant
 - [Nexus PR #403](https://github.com/razorpay/nexus/pull/403) — open workflow-agnostic suppression-store design and fail-closed contract
 - [TRAI — Telecom Commercial Communications Customer Preference Regulations, 2018](https://www.trai.gov.in/sites/default/files/2024-09/RegulationUcc19072018.pdf) — official customer-preference framework for commercial communications

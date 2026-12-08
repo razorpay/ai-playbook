@@ -211,7 +211,7 @@ If no supported client can host the workflow, continue to B.4 and evaluate a cus
 
 - [`razorpay/claude-plugins` README](https://github.com/razorpay/claude-plugins#readme) — current marketplace and installation path.
 - [`razorpay/claude-plugins` contribution guide](https://github.com/razorpay/claude-plugins/blob/master/docs/CONTRIBUTING.md) — current package, validation, and review requirements.
-- [2026-08-04 `#ai-help` publication request](https://razorpay.slack.com/archives/C08C35GKJKD/p1785816759045759) — why a repository package and Cowork availability need separate proof.
-- [2026-08-13 `#ai-help` setup request](https://razorpay.slack.com/archives/C08C35GKJKD/p1786587471592669) — current PM-facing demand for an explicit Cowork route.
+- 2026-08-04 `#ai-help` publication request — why a repository package and Cowork availability need separate proof.
+- 2026-08-13 `#ai-help` setup request — current PM-facing demand for an explicit Cowork route.
 - [B.2 — Publishing a shared skill](B02-skill-pack-publishing.md)
 - [G.7 — Writing your first SKILL.md](../../03-green/a-craft/G07-writing-your-first-skill.md)

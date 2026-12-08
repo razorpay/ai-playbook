@@ -59,7 +59,7 @@ Escalation: If any RED persists after one hour of fixes, post this report in #ai
 
 ## When to escalate
 
-If you have a RED check that has persisted for more than one hour after applying the one-line fix, paste your full setup-verify output into [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD). Do not paste partial output. Do not paste "it's broken". The full output gives the support channel what they need to help quickly.
+If you have a RED check that has persisted for more than one hour after applying the one-line fix, paste your full setup-verify output into `#ai-help`. Do not paste partial output. Do not paste "it's broken". The full output gives the support channel what they need to help quickly.
 
 ## What this skill is not
 

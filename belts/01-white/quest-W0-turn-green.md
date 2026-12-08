@@ -64,7 +64,7 @@ For each non-GREEN row:
 2. rerun the failed command after the repair and terminal restart, if required;
 3. refresh the complete seven-row table.
 
-If any RED persists after one focused repair, post the redacted failed command and output in [`#ai-help`](https://razorpay.slack.com/archives/C08C35GKJKD) with the fix you tried.
+If any RED persists after one focused repair, post the redacted failed command and output in `#ai-help` with the fix you tried.
 
 ### If a check cannot start
 
