@@ -97,10 +97,8 @@ The hub is published to GitHub Pages on every merge to master and is accessible 
 | Trigger | What happens | URL |
 |---------|-------------|-----|
 | Push to `master` | Site builds and deploys automatically (~2 min) | https://razorpay.github.io/ai-playbook/ |
-| PR opened / updated | Preview build deploys automatically | `https://razorpay.github.io/ai-playbook/pr-preview/pr-{N}/` |
-| PR closed / merged | Preview is automatically removed | — |
 
-The bot posts a comment on every PR with the preview URL so you can verify the rendered output before merging.
+There are no PR preview deploys: the org's GitHub Actions allowlist blocks the preview action. To check rendered output before merging, run `npm run build && npm run preview` in `hub/`.
 
 ### Trigger a manual redeploy
 
