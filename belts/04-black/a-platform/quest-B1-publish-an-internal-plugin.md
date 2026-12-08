@@ -102,7 +102,7 @@ State the agent compatibility claim before opening the PR. If you name more than
 
 ### Step 6 — Open and merge the pull request (~30 minutes)
 
-Open a normal PR to `razorpay/agent-skills`. State the use case, path decision, owner, invocation, validation, compatibility claim, and non-goals. Link the matrix evidence when the claim names multiple agents. Get approval from the owning team; involve DevEx when the PR changes repository structure. After merge, confirm the real `npx skills add razorpay/agent-skills --skill <skill-name>` command from a clean environment.
+Open a normal PR to `razorpay/agent-skills`. State the use case, path decision, owner, invocation, validation, compatibility claim, and non-goals. Link the matrix evidence when the claim names multiple agents. Get approval from the owning team; involve DevEx when the PR changes repository structure. After merge, confirm the real `npx skills@1.9.1 add razorpay/agent-skills --skill <skill-name>` command from a clean environment.
 
 ### Step 7 — Announce (~30 minutes elapsed)
 

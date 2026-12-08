@@ -30,7 +30,7 @@ The unit of contribution is a **skill directory in the shared repository**, not 
 - Put the skill in the right `razorpay/agent-skills` directory: shared technical capability, team-owned workflow, or cross-functional business workflow.
 - Keep the required instructions in `SKILL.md`; use `references/`, `scripts/`, and `assets/` only when they earn their keep.
 - Run the repository validation, open a normal PR, and get approval from the owning team. Structural changes also need DevEx review.
-- Prove the merged skill installs with `npx skills add razorpay/agent-skills --skill <skill-name>`.
+- Prove the merged skill installs with `npx skills@1.9.1 add razorpay/agent-skills --skill <skill-name>`.
 - Name the agent clients you actually tested. One successful client proves one client—not universal portability.
 - Do not invent a wrapper pack merely to look platform-shaped. A boring, installable directory beats an elegant diagram nobody can run.
 
@@ -97,10 +97,10 @@ Do not add a README, changelog, install guide, or `pack.yml` inside every skill 
 
 ### 1. Search before creating
 
-Check whether a skill already covers the job:
+Check whether a skill already covers the job. `skills` is the open-source skills CLI from Vercel Labs ([`vercel-labs/skills`](https://github.com/vercel-labs/skills)); the commands in this chapter pin a version so `npx` never runs whatever was published to the registry last. Bump the pin deliberately, not by dropping it.
 
 ```bash
-npx skills add razorpay/agent-skills --list
+npx skills@1.9.1 add razorpay/agent-skills --list
 ```
 
 Also search the repository by workflow and trigger language. If an existing skill is close, improve it instead of creating a near-duplicate with a more exciting name.
@@ -155,7 +155,7 @@ Get review from the owning team. The current repository workflow routes structur
 Do not count “merged” as “published” until a consumer can install it:
 
 ```bash
-npx skills add razorpay/agent-skills --skill <skill-name>
+npx skills@1.9.1 add razorpay/agent-skills --skill <skill-name>
 ```
 
 For a specific supported agent, use the selector documented by the current repository or client. Test from a clean environment or with a teammate who did not author the skill, then run one representative invocation.
@@ -225,7 +225,7 @@ This checklist is the interactive element: run it before opening the PR, then pa
 
 **Personal ownership.** The original author is the only person who can explain or review the workflow. Fix: route the PR through the team or function that owns the underlying job and update CODEOWNERS where the repository requires it.
 
-**Passing prose review but failing installation.** The Markdown looks good in the PR, but the merged path or skill name cannot be installed. Fix: run the real `npx skills add ... --skill ...` path from a clean environment.
+**Passing prose review but failing installation.** The Markdown looks good in the PR, but the merged path or skill name cannot be installed. Fix: run the real `npx skills@1.9.1 add ... --skill ...` path from a clean environment.
 
 **Central-approval queue by habit.** A normal skill PR waits on a platform team that does not own the workflow. Fix: get the owning team's approval; involve DevEx when the contribution changes repository structure or the documented path requires it.
 
