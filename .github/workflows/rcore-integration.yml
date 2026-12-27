@@ -16,14 +16,22 @@ on:
   issue_comment:
     types: [created]
 
+permissions:
+  contents: read
+
 jobs:
   rCoRe:
+    permissions:
+      contents: write
+      actions: write
+      checks: write
+      id-token: write
+      issues: write
+      pull-requests: write
+      statuses: write
     # Only run on pull request events or comments on pull requests
-    if: >
-      github.event_name == 'pull_request' || 
-      github.event_name == 'pull_request_review' ||
-      github.event_name == 'pull_request_review_comment' ||
-      (github.event_name == 'issue_comment' && github.event.issue.pull_request)
+    if: >-
+      (github.event_name == 'pull_request' || github.event_name == 'pull_request_review' || github.event_name == 'pull_request_review_comment' || (github.event_name == 'issue_comment' && github.event.issue.pull_request)) && (!contains(fromJSON('["issue_comment","pull_request_review_comment"]'), github.event_name) || contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
     uses: razorpay/actions/.github/workflows/rcore-suite.yml@master
     with:
       runner_name: 'self-hosted'

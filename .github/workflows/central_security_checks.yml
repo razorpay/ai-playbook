@@ -5,7 +5,13 @@ on:
     branches: ["master"]
   schedule:
     - cron: "0 17 * * *"
+permissions:
+  contents: read
 jobs:
   Security-Scan:
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
     uses: razorpay/security-action/.github/workflows/central_security_checks_prod.yml@master
     secrets: inherit
